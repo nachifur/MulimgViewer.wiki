@@ -87,3 +87,6 @@ Use the `up, down, left and right` of the keyboard to move the image in the imag
 
 1. Use the multi-image browsing mode (input paths are modes 1 and 2), and the image names in the compared folders need to be the same!
 2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2... when sort files. 
+
+## License
+https://www.gnu.org/licenses/gpl-3.0.en.html
