@@ -105,11 +105,17 @@ Both: Save at the same time
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f2.jpg)
 
-### 4.3.3 Auto save
+### 4.3.3 Image arrangement automation
+Default: `num per img = -1`, then it is the program automatic layout mode. `num per img` indicates how many images are needed to synthesize one image.
+
+### 4.3.4 Unlock image arrangement
+When `num per img = 1 or >1`, the image layout is in manual mode, and row and col can be adjusted.
+
+### 4.3.5 Auto save
 
 Select check box - auto save, click save 💾️
 
-### 4.3.4 Image size normalization
+### 4.3.6 Image size normalization
 
 Fill: The image size is the largest size in a group of images, the filling mode
 
@@ -119,11 +125,11 @@ Resize: The image size is the average size in a group of images, zoom mode
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f3.jpg)
 
-### 4.3.5 Image interval
+### 4.3.7 Image interval
 
 The gap value can control the spacing in the x and y directions. You can use a **negative value**, and then you can achieve the effect of ** overlap**.
 
-### 4.3.6 Image fill
+### 4.3.8 Image fill
 
 Support multiple color filling. Support background filling **transparent**. **Also support foreground transparency adjustment**.
 
