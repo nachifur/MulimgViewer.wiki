@@ -54,7 +54,7 @@ Mulimg_viewer can easily complete vertical and horizontal stitching, supports **
 
 ## 4.Instructions
 ## 4.1 Operation process
-1. Fill in the **layout parameters** in Setting: num per row (several pictures in a row), num per img (a picture consists of several sub pictures), num per column (several pictures in a column)
+1. Fill in the **layout parameters** in Setting: row (several pictures in a row), num per img (a picture consists of several sub pictures), col (several pictures in a column)
 2. File->Input path, select the **input mode** (3 types)
 
      2.1. Parallel auto:: A folder with multiple subfolders. There are n subfolders under a folder, and there are pictures in the subfolders.
