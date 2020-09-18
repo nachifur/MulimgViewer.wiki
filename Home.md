@@ -33,11 +33,12 @@ sudo dpkg -i xxx.deb
 #### Run
 ```bash
 /etc/Mulimg_viewer/main
+
+```
 ## 3. window
 An exe file has been packaged and tested under win10. You can also download the source code and run `main.py`.
 
-```
-## 3. Application
+## 4. Application
 ### Example 1:
 
 In deep learning, you may encounter the following problem: When comparing one or more models, multiple output folders are generated. If you judge which model is the best through certain indicators, you need to **select** the corresponding **image pair** to compare the experimental results.
@@ -52,22 +53,23 @@ Mulimg_viewer can easily complete vertical and horizontal stitching, supports **
 ![software interface](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
 
 
-## 4.Instructions
-## 4.1 Operation process
-1. Fill in the **layout parameters** in Setting: row (several pictures in a row), num per img (a picture consists of several sub pictures), col (several pictures in a column)
-2. File->Input path, select the **input mode** (3 types)
+## 5. Instructions
 
-     2.1. Parallel auto:: A folder with multiple subfolders. There are n subfolders under a folder, and there are pictures in the subfolders.
+## 5.1 Operation Process
+1. Fill in the layout parameters in **Setting**: row (several pictures in a row), num per img (a picture consists of several sub-pictures), col (a column has several pictures)
+2. File->Input path, select **input mode** (3 types)
 
-     2.2. Parallel manual: Manually select multiple subfolders.
+    2.1. Sequential: Multiple pictures in a folder.
 
-     2.3. Sequential： Multiple pictures in a folder.
+    2.2. Parallel auto: A folder with multiple subfolders. There are n subfolders under a folder, and there are pictures in the subfolders.
 
-3. At this time the picture is displayed on the panel, you can use **next and last** to view the next and previous pictures
-4. File->Out path, select the **output path**. The output folder name is the input subfolder name. When the name of the subfolder is the same, it becomes the `name + number` when saving.
-## 4.2 Shortcut key operation
+    2.3. Parallel manual: Manually select multiple subfolders.
 
-Input mode:
+3. At this time, the picture is displayed on the panel, you can use **next, last** to view the next and previous pictures
+4. File->Out path, **Select the output path**. The output folder name is the input subfolder name. When the name of the subfolder is the same, it becomes the name + number when saving.
+
+## 5.2 Shortcut keys
+Enter the path:
 
     Sequential: Ctrl+E
 
@@ -79,43 +81,46 @@ Output path: Ctrl+O
 
 Next: Ctrl+N
 
-Previous: Ctrl+L
+Previous Ctrl+L
 
 Save: Ctrl+S
 
 Refresh: Ctrl+R
 
-Use the `up, down, left and right` of the keyboard to move the image in the image panel.
-## 4.3 Features
-### 4.3.1 Input mode
+Use the up, down, left, and right of the keyboard to move the image in the image panel.
 
-1 is a **serial** browsing mode. There are different pictures in a folder with different names, which are used for stitching these pictures.
+## 5.3 Function introduction
 
-2 and 3 are **parallel** browsing mode. It is necessary to ensure that **the names of the images under each subfolder are the same** for comparison of different images.
+### 5.3.1 Input mode
 
-![Input mode](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f1.jpg)
+1 is the **Serial View** mode. There are different pictures in a folder with different names, which are used to stitch these pictures.
 
-### 4.3.2 Output Mode
+2 and 3 are in the **Parallel View** mode, you need to ensure that the pictures under each subfolder have the same name for comparison of different pictures.
 
-Select: Used when **image selection**, save the currently browsed image to different folders
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f1.jpg)
+
+### 5.3.2 Output mode:
 
 Stitch: Used when **image stitching**, save the stitched image to the *stitch_images* directory
+
+select: Used in **image selection**, save the currently browsed images to different folders
 
 Both: Save at the same time
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f2.jpg)
 
-### 4.3.3 Image arrangement automation
-Default: `num per img = -1`, then it is the program automatic layout mode. `num per img` indicates how many images are needed to synthesize one image.
+### 5.3.3 Image Arrangement Automation
 
-### 4.3.4 Unlock image arrangement
-When `num per img = 1 or >1`, the image layout is in manual mode, and row and col can be adjusted.
+Default: num per img = -1, then it is the program **automatic layout mode**. num per img means that several images are combined into one image.
 
-### 4.3.5 Auto save
+### 5.3.4 Cancel image arrangement automation
+When num per img = 1 or >1, the image layout is in **manual mode**, at this time row and col can be adjusted.
 
-Select check box - auto save, click save 💾️
+### 5.3.5 Auto save
 
-### 4.3.6 Image size normalization
+Tick ​​auto save, click save 💾️
+
+### 5.3.6 Image size normalization
 
 Fill: The image size is the largest size in a group of images, the filling mode
 
@@ -125,18 +130,30 @@ Resize: The image size is the average size in a group of images, zoom mode
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f3.jpg)
 
-### 4.3.7 Image interval
+### 5.3.7 Image interval
 
-The gap value can control the spacing in the x and y directions. You can use a **negative value**, and then you can achieve the effect of ** overlap**.
+The gap value can control the spacing in the x and y directions. You can use a **negative number**, and then you can achieve the effect of **covering overlap**.
 
-### 4.3.8 Image fill
+### 5.3.8 Image Fill
 
 Support multiple color filling. Support background filling **transparent**. **Also support foreground transparency adjustment**.
 
-## 5. Notes
+## 6. Attention
 
 1. Use the multi-image browsing mode (input paths are modes 1 and 2), and the image names in the compared folders need to be the same!
-2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2... when sort files. 
+2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2...
 
-## 6. License
+## 7. License
 https://www.gnu.org/licenses/gpl-3.0.en.html
+
+## 8. Future enhancements
+Thanks for your comments! You can express your opinions in issues and thank you for adopting them! If you want to cooperate with me in development, please contact me!
+- [x] Add precise positioning (currently there is a slider)
+- [x] Add image index view to facilitate precise positioning
+- [ ] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
+- [ ] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
+- [ ] Add delete function (perfect filter function)
+- [ ] Multi-template puzzles with any number of images, each image can be rotated and translated after clicking
+- [ ] Used for image classification and annotation?
+## 9. Acknowledgements
+nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
