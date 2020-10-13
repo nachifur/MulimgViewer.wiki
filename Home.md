@@ -157,3 +157,13 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [ ] Used for image classification and annotation?
 ## 9. Acknowledgements
 nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
+## 10. Cite This Project
+If you use this project in your research please use the following BibTeX entry.
+```
+@misc{Mulimgviewer2020,
+  author =       {Jiawei Liu},
+  title =        {{Mulimg viewer: A multi-image viewer for image comparison and image stitching}},
+  howpublished = {\url{https://github.com/nachifur/Mulimg_viewer}},
+  year =         {2020}
+}
+```
