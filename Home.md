@@ -1,7 +1,12 @@
 # Mulimg viewer
 ## 1. Introduction
-[Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image browser that can view multiple images in one interface, which is convenient for image comparison, image pair selection, and image stitching.
-## Installation guide 
+[Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image browser that can view multiple images in one interface, which is 
+convenient for image comparison, image pair selection, and image stitching.
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f6.gif)
+
+## Installation guide
+
 [Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/Mulimg_viewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
 
 [Test image folder download link](https://github.com/nachifur/Mulimg_viewer/blob/master/img/test_img.zip)
@@ -49,7 +54,7 @@ In deep learning, you may encounter the following problem: When comparing one or
 
 ### Example 2:
 
-Mulimg_viewer can easily complete vertical and horizontal stitching, supports **automatic stitching and saving**.
+Mulimg_viewer can easily complete vertical and horizontal stitching, supports **automatic stitching and saving, support parallel zoom**.
 ![software interface](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
 
 
@@ -57,13 +62,15 @@ Mulimg_viewer can easily complete vertical and horizontal stitching, supports **
 
 ## 5.1 Operation Process
 1. Fill in the layout parameters in **Setting**: row (several pictures in a row), num per img (a picture consists of several sub-pictures), col (a column has several pictures)
-2. File->Input path, select **input mode** (3 types)
+2. File->Input path, select **input mode**
 
     2.1. Sequential: Multiple pictures in a folder.
 
     2.2. Parallel auto: A folder with multiple subfolders. There are n subfolders under a folder, and there are pictures in the subfolders.
 
     2.3. Parallel manual: Manually select multiple subfolders.
+    
+    2.4. Image file list: Import image list file from file
 
 3. At this time, the picture is displayed on the panel, you can use **next, last** to view the next and previous pictures
 4. File->Out path, **Select the output path**. The output folder name is the input subfolder name. When the name of the subfolder is the same, it becomes the name + number when saving.
@@ -76,6 +83,8 @@ Enter the path:
     Parallel auto: Ctrl+A
 
     Parallel manual: Ctrl+M
+    
+    Image file list: Ctrl+F
 
 Output path: Ctrl+O
 
@@ -95,48 +104,88 @@ Use the up, down, left, and right of the keyboard to move the image in the image
 
 1 is the **Serial View** mode. There are different pictures in a folder with different names, which are used to stitch these pictures.
 
-2 and 3 are in the **Parallel View** mode, you need to ensure that the pictures under each subfolder have the same name for comparison of different pictures.
+2 and 3 are in the **Parallel View** mode, you need to ensure that the pictures under each subfolder have the same name for comparison of 
+different pictures.
+
+4 is **custom mode**, importing picture lists from txt, csv files. Support csv file multi-line multi-column display. If you need automatic arrangement, set `Num per img` to -1.
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f1.jpg)
 
 ### 5.3.2 Output mode:
 
-Stitch: Used when **image stitching**, save the stitched image to the *stitch_images* directory
+Stitch: Save the stitched image to the *stitch_images* directory
 
-select: Used in **image selection**, save the currently browsed images to different folders
+Select: Save the currently browsed images to different folders, the default is copy mode, select `Move file` as cut mode.
 
-Both: Save at the same time
+Magnifer: Save the magnified image separately to facilitate the user's post-processing.
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f2.jpg)
 
 ### 5.3.3 Image Arrangement Automation
 
-Default: num per img = -1, then it is the program **automatic layout mode**. num per img means that several images are combined into one image.
+Default: `Num per img` = -1, then it is the program **automatic layout mode**. `Num per img` means that several images are combined into one image.
 
 ### 5.3.4 Cancel image arrangement automation
-When num per img = 1 or >1, the image layout is in **manual mode**, at this time row and col can be adjusted.
 
-### 5.3.5 Auto save
+When `num per img` = 1 or >1, the image layout is in **manual mode**, then `row` and `col` can be adjusted.
+
+### 5.3.5. Serial display in parallel mode
+
+At this time, you need to select `Parallel+Sequential`, you can display the first n pictures of folders 1-12 at the same time, n can be set by `Num per img`.
+
+
+### 5.3.6 Auto save
 
 Tick ​​auto save, click save 💾️
 
-### 5.3.6 Image size normalization
+### 5.3.7 Image size normalization
 
-Fill: The image size is the largest size in a group of images, the filling mode
+Fill: The image size is the largest size in a group of images, the filling mode (maintain the original pixel resolution)
 
-Crop: Image size is the smallest size in a group of images, crop mode
+Crop: Image size is the smallest size in a group of images, crop mode (maintain original pixel resolution)
 
-Resize: The image size is the average size in a group of images, zoom mode
+Resize: The image size is the average size in a group of images, zoom mode (do not maintain the original pixel resolution)
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f3.jpg)
 
-### 5.3.7 Image interval
+### 5.3.8 Image interval
 
-The gap value can control the spacing in the x and y directions. You can use a **negative number**, and then you can achieve the effect of **covering overlap**.
+The `gap` value can control the spacing in x and y directions. You can use a **negative number**, and then you can achieve the effect of **covering overlap**.
 
-### 5.3.8 Image Fill
+### 5.3.9 Image Fill
 
 Support multiple color filling. Support background filling **transparent**. **Also support foreground transparency adjustment**.
+
+### 5.3.10 Parallel manual mode supports path import and save
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f4.jpg)
+
+### 5.3.11 Independent display and output size
+
+This function can ensure that the displayed scale is independent of the output.
+
+**Application scenario**:
+1. When browsing and displaying 100 images at the same time, the screen can’t fit, just use `Show scale` to zoom
+2. The saved pictures caused by 100 stitching are very large, and the file size can be easily controlled by using `Output scale`
+
+### 5.3.12 Parallel zoom
+**operating**:
+
+1. Click the zoom in button
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f5.jpg)
+
+2. The mouse changes to a cross cursor and draw a frame on the first picture in the upper left corner
+3. Press and hold the left mouse button, select the zoomed area, release the left mouse button, the zoomed result will be displayed
+
+**Tip**:
+
+1. **The right mouse button can move the position of the box**
+2. The size of the default zoomed-in result is the same as the original picture. Turn off `Keep size` to get the zoomed result of **any aspect ratio**
+3. Enlarge `Scale`, the default is `-1,1`, which is automatically set, and the enlarged image is placed below the original image by default. If the height of the magnifying box is greater than the width, the magnification factor is: the height of the original image/the height of the magnifying box. At this time, you can select `Vertical`,`Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image
+4. Enlarge `Scale`, support custom multiple enlargement, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
+5. Set `Draw line width` to 0 to hide the box
+6. The unit of `Draw line width` is pixel, which remains unchanged at all zooms. Note: If the width of the displayed frame is appropriate when `Show scale` is `0.1,0.1` and ʻOutput scale` is `1,1`, then the width of the output frame may be smaller than the image size
 
 ## 6. Attention
 
@@ -150,9 +199,9 @@ https://www.gnu.org/licenses/gpl-3.0.en.html
 Thanks for your comments! You can express your opinions in issues and thank you for adopting them! If you want to cooperate with me in development, please contact me!
 - [x] Add precise positioning (currently there is a slider)
 - [x] Add image index view to facilitate precise positioning
-- [ ] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
-- [ ] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
-- [ ] Add delete function (perfect filter function)
+- [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
+- [x] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
+- [x] Add delete function (perfect filter function)
 - [ ] Multi-template puzzles with any number of images, each image can be rotated and translated after clicking
 - [ ] Used for image classification and annotation?
 ## 9. Acknowledgements
