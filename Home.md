@@ -187,10 +187,19 @@ This function can ensure that the displayed scale is independent of the output.
 5. Set `Draw line width` to 0 to hide the box
 6. The unit of `Draw line width` is pixel, which remains unchanged at all zooms. Note: If the width of the displayed frame is appropriate when `Show scale` is `0.1,0.1` and ʻOutput scale` is `1,1`, then the width of the output frame may be smaller than the image size
 
+### 5.3.13 Automatic adjustment of window size
+Just close `Auto layout`.
+
 ## 6. Attention
+
+### 6.1 Parallel mode
 
 1. Use the multi-image browsing mode (Parallel manual and Parallel auto), and the image names in the compared folders need to be the same!
 2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2...
+
+### 6.2 Multi-image stitching, large pixels, window size issues
+1. You can maximize the window, or close `Auto layout`.
+2. Adjust the `Show scale`, 0.2, 0.2 zoom out, 2, 2 zoom in.
 
 ## 7. License
 https://www.gnu.org/licenses/gpl-3.0.en.html
