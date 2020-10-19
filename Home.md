@@ -1,6 +1,6 @@
 # Mulimg viewer
 ## 1. Introduction
-[Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image browser that can view multiple images in one interface, which is 
+[Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image viewer that can view multiple images in one interface, which is 
 convenient for image comparison, image pair selection, and image stitching.
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f6.gif)
@@ -54,7 +54,7 @@ In deep learning, you may encounter the following problem: When comparing one or
 
 ### Example 2:
 
-Mulimg_viewer can easily complete vertical and horizontal stitching, supports **automatic stitching and saving, support parallel zoom**.
+Mulimg_viewer can easily complete vertical and horizontal stitching, supports **automatic stitching and saving, support parallel zooming in/out**.
 ![software interface](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
 
 
@@ -66,14 +66,14 @@ Mulimg_viewer can easily complete vertical and horizontal stitching, supports **
 
     2.1. Sequential: Multiple pictures in a folder.
 
-    2.2. Parallel auto: A folder with multiple subfolders. There are n subfolders under a folder, and there are pictures in the subfolders.
+    2.2. Parallel auto: A folder with multiple subfolders. Each subfolders contain multiple pictures.
 
-    2.3. Parallel manual: Manually select multiple subfolders.
+    2.3. Parallel manual: Manually select multiple folders.
     
-    2.4. Image file list: Import image list file from file
+    2.4. Image file list: Import image list file from a .txt/.csv file.
 
-3. At this time, the picture is displayed on the panel, you can use **next, last** to view the next and previous pictures
-4. File->Out path, **Select the output path**. The output folder name is the input subfolder name. When the name of the subfolder is the same, it becomes the name + number when saving.
+3. At this time, the picture is displayed on the panel, you can use **next, previous** to view the next and previous pictures
+4. File->Out path, **Select the output path**. The output folder's name is the same as input folder. When conficts occur, it will become the name + number when saving.
 
 ## 5.2 Shortcut keys
 Enter the path:
