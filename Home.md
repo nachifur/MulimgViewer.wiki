@@ -189,7 +189,7 @@ This function can ensure that the displayed scale is independent of the output.
 
 ## 6. Attention
 
-1. Use the multi-image browsing mode (input paths are modes 1 and 2), and the image names in the compared folders need to be the same!
+1. Use the multi-image browsing mode (Parallel manual and Parallel auto), and the image names in the compared folders need to be the same!
 2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2...
 
 ## 7. License
