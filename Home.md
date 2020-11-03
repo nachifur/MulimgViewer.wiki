@@ -200,6 +200,7 @@ Just close `Auto layout`.
 ### 6.2 Multi-image stitching, large pixels, window size issues
 1. You can maximize the window, or close `Auto layout`.
 2. Adjust the `Show scale`, 0.2, 0.2 zoom out, 2, 2 zoom in.
+3. Change `Truth resolution`, resize all photos to the same size, **friendly browsing**.
 
 ## 7. License
 https://www.gnu.org/licenses/gpl-3.0.en.html
