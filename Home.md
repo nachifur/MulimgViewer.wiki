@@ -61,8 +61,8 @@ Mulimg_viewer **supports automatic splicing and saving, and supports parallel zo
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f7.jpg)
 
-### Example 3: Database browsing, paired data
-How long does it take to browse a database of 1,000 images? Show 100 pictures at a time using Mulimg_viewer, just click 10 times to complete! Similarly. Mulimg_viewer also can conveniently browse and compare paired data.
+### Example 3: Dataset browsing, paired data
+How long does it take to browse a Dataset of 1,000 images? Show 100 pictures at a time using Mulimg_viewer, just click 10 times to complete! Similarly. Mulimg_viewer also can conveniently browse and compare paired data.
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f8.jpg)
 
