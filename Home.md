@@ -44,18 +44,27 @@ sudo dpkg -i xxx.deb
 An exe file has been packaged and tested under win10. You can also download the source code and run `main.py`.
 
 ## 4. Application
-### Example 1:
+### Example 1: Parallel browsing, selection and saving
 
-In deep learning, you may encounter the following problem: When comparing one or more models, multiple output folders are generated. If you judge which model is the best through certain indicators, you need to **select** the corresponding **image pair** to compare the experimental results.
+**Before** You may need to open multiple images, compare them one by one, find the image in the folder, and copy it to another place.
 
-**Previously**, you might need to open multiple images, compare them one by one, find the image in a folder, and copy it to another location.
+**Now** just use the Mulimg_viewer, **save the contrast image pair to the local with one click**!
 
-**Now**, just use the Mulimg_viewer multi-image browser, enter each directory you want to compare, and then save the comparison image pair locally with one click!
+Mulimg_viewer **supports automatic splicing and saving. 
 
-### Example 2:
 
-Mulimg_viewer can easily complete vertical and horizontal stitching, supports **automatic stitching and saving, support parallel zooming in/out**.
-![software interface](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
+### Example 2: Parallel zoom
+
+Mulimg_viewer **supports automatic splicing and saving, and supports parallel zooming**!
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f7.jpg)
+
+### Example 3: Database browsing, paired data
+How long does it take to browse a database of 1,000 images? Show 100 pictures at a time using Mulimg_viewer, just click 10 times to complete! Similarly. Mulimg_viewer also can conveniently browse and compare paired data.
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f8.jpg)
 
 
 ## 5. Instructions
