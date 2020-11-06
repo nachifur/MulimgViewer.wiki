@@ -235,3 +235,4 @@ If you use this project in your research please use the following BibTeX entry.
   year =         {2020}
 }
 ```
+[![HitCount](http://hits.dwyl.com/nachifur/Mulimg_viewer.svg)](http://hits.dwyl.com/nachifur/Mulimg_viewer)
