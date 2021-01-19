@@ -30,7 +30,7 @@ Solution:
 sudo chmod 777 * -R /home/liu/.local/share
 ```
 ### 2.2 Install and run using deb package
-[The deb package has been released](https://github.com/nachifur/Mulimg_viewer/releases) and has been tested on Ubuntu 18.04 (before v3) or ubuntu 20.04(after v3.1).
+[The deb package has been released](https://github.com/nachifur/Mulimg_viewer/releases) and has been tested on Ubuntu 18.04 (before v3) or ubuntu 20.04 (after v3.1).
 #### Install
 ```bash
 sudo dpkg -i xxx.deb
