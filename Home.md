@@ -221,8 +221,8 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
 - [x] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
 - [x] Add delete function (perfect filter function)
-- [ ] Multi-template puzzles with any number of images, each image can be rotated and translated after clicking
-- [ ] Used for image classification and annotation?
+- [ ] Each image can be rotated after clicking
+- [ ] Add multi-frame zoom function
 ## 9. Acknowledgements
 nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
 ## 10. Cite This Project
