@@ -221,6 +221,7 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
 - [x] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
 - [x] Add delete function (perfect filter function)
+- [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
 - [ ] Each image can be rotated after clicking
 - [ ] Add multi-frame zoom function
 ## 9. Acknowledgements
