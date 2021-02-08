@@ -3,13 +3,19 @@
 [Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image viewer that can view multiple images in one interface, which is 
 convenient for image comparison, image pair selection, and image stitching.
 
+Features：
+* Parallel display of multi-path folders
+* Multi-frame parallel zoom
+* Tap to rotate
+* Support remote directory
+
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f6.gif)
 
-## Installation guide
+**Download link**： [Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/Mulimg_viewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
 
-[Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/Mulimg_viewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
+**Test image folder download link**: https://github.com/nachifur/Mulimg_viewer/blob/master/img/test_img.zip
 
-[Test image folder download link](https://github.com/nachifur/Mulimg_viewer/blob/master/img/test_img.zip)
+Your star is my biggest support for developing and improving this project!
 
 ## 2. Ubuntu
 It is recommended to use conda installation, `pip install wxpython` may fail.
@@ -23,14 +29,15 @@ sudo apt-get install build-essential libgtk-3-dev
 ```python
 python3 main.py
 ```
-Notes: Failed to open file “/home/liu/.local/share/recently-used.xbel
+
+Error: Failed to open file “/home/liu/.local/share/recently-used.xbel
 
 Solution: 
 ```bash
 sudo chmod 777 * -R /home/liu/.local/share
 ```
 ### 2.2 Install and run using deb package
-[The deb package has been released](https://github.com/nachifur/Mulimg_viewer/releases) and has been tested on Ubuntu 18.04 (before v3) or ubuntu 20.04 (after v3.1).
+The deb package has been released and has been tested on Ubuntu 18.04 (before v3) or ubuntu 20.04 (after v3.1).
 #### Install
 ```bash
 sudo dpkg -i xxx.deb
@@ -46,26 +53,40 @@ An exe file has been packaged and tested under win10. You can also download the 
 ## 4. Application
 ### Example 1: Parallel browsing, selection and saving
 
-**Before** You may need to open multiple images, compare them one by one, find the image in the folder, and copy it to another place.
+**Before** you may need to open multiple images, compare them one by one, find the image in the folder, and copy it to another place.
 
 **Now** just use the Mulimg_viewer, **save the contrast image pair to the local with one click**!
 
-Mulimg_viewer **supports automatic splicing and saving. 
+Picture selection uses copy by default, and select `Move file` to cut. Picture selection function: `Parallel auto` or `Parallel manual`, turn off `Parallel+Sequential`.
 
 
 ### Example 2: Parallel zoom
 
 Mulimg_viewer **supports automatic splicing and saving, and supports parallel zooming**!
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f0.jpg)
-
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f7.jpg)
+
+At the same time, it supports drawing a frame at any position (press and move the left mouse button), and zoom in multiple frames in parallel (click the right mouse button to generate a new frame).
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f11.gif)
 
 ### Example 3: Dataset browsing, paired data
 How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using Mulimg_viewer, **just click 10 times** to complete! Similarly. Mulimg_viewer also can conveniently browse and compare paired data.
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f8.jpg)
 
+### Example 4: Support images browsing through remote mounting directory
+After mounting the directory of the remote server, select the directory in Mulimg_viewer to complete the picture browsing. 
+
+For example: use ubuntu's file manager `nautilus`, `stfp://10.8.0.4` to connect to the server.
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f9.jpg)
+
+### Example 5: Support click to rotate
+
+While splicing multiple pictures, click the left mouse button to complete the picture rotation.
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f10.gif)
 
 ## 5. Instructions
 
@@ -157,9 +178,10 @@ Resize: The image size is the average size in a group of images, zoom mode (do n
 
 ![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f3.jpg)
 
-### 5.3.8 Image interval
 
-The `gap` value can control the spacing in x and y directions. You can use a **negative number**, and then you can achieve the effect of **covering overlap**.
+### 5.3.8 Image gap
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f12.jpg)
 
 ### 5.3.9 Image Fill
 
@@ -186,18 +208,27 @@ This function can ensure that the displayed scale is independent of the output.
 
 2. The mouse changes to a cross cursor and draw a frame on the first picture in the upper left corner
 3. Press and hold the left mouse button, select the zoomed area, release the left mouse button, the zoomed result will be displayed
+4. Right mouse button to achieve multi-frame zoom
 
 **Tip**:
 
-1. **The right mouse button can move the position of the box**
-2. The size of the default zoomed-in result is the same as the original picture. Turn off `Keep size` to get the zoomed result of **any aspect ratio**
-3. Enlarge `Scale`, the default is `-1,1`, which is automatically set, and the enlarged image is placed below the original image by default. If the height of the magnifying box is greater than the width, the magnification factor is: the height of the original image/the height of the magnifying box. At this time, you can select `Vertical`,`Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image
-4. Enlarge `Scale`, support custom multiple enlargement, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
-5. Set `Draw line width` to 0 to hide the box
-6. The unit of `Draw line width` is pixel, which remains unchanged at all zooms. Note: If the width of the displayed frame is appropriate when `Show scale` is `0.1,0.1` and ʻOutput scale` is `1,1`, then the width of the output frame may be smaller than the image size
+1. The size of the default zoomed-in result is the same as the original picture. Turn off `🔍️Keep size` to get the zoomed result of **any aspect ratio**.
+2. `🔍️Scale`, the default is `-1,1`, and the scale is automatically set.
+3. You can select `Vertical`, `Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image.
+4. `🔍️Scale`, supports custom magnification, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
+5. Set `Draw line width` to 0 to hide the frame.
+6. The unit of `Draw line width` is pixel, and the line width remains unchanged under all zooming. If the width of the displayed frame is appropriate when `Show scale` is `0.1,0.1` and `Output scale` is `1,1`, then the width of the output frame may be smaller than the image size.
 
 ### 5.3.13 Automatic adjustment of window size
 Just close `Auto layout`.
+
+### 5.3.14 Browse pictures, precise positioning
+Move the slider to realize coarse positioning.
+1. `Help`->`Index table`
+2. View the picture to display the serial number
+3. Enter the serial number and press Enter
+
+![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f13.jpg)
 
 ## 6. Attention
 
@@ -222,8 +253,8 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
 - [x] Add delete function (perfect filter function)
 - [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
-- [ ] Each image can be rotated after clicking
-- [ ] Add multi-frame zoom function
+- [x] Each image can be rotated after clicking
+- [x] Add multi-frame zoom function (@JuZiSYJ provides suggestions for improvement)
 ## 9. Acknowledgements
 nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
 ## 10. Cite This Project
