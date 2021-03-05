@@ -1,6 +1,6 @@
-# Mulimg viewer
+# MulimgViewer
 ## 1. Introduction
-[Mulimg_viewer](https://github.com/nachifur/Mulimg_viewer) is a multi-image viewer that can view multiple images in one interface, which is 
+[MulimgViewer](https://github.com/nachifur/MulimgViewer) is a multi-image viewer that can view multiple images in one interface, which is 
 convenient for image comparison, image pair selection, and image stitching.
 
 Features：
@@ -9,11 +9,11 @@ Features：
 * Tap to rotate
 * Support remote directory
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f6.gif)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f6.gif)
 
-**Download link**： [Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/Mulimg_viewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
+**Download link**： [Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/MulimgViewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
 
-**Test image folder download link**: https://github.com/nachifur/Mulimg_viewer/blob/master/img/test_img.zip
+**Test image folder download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
 
 Your star is my biggest support for developing and improving this project!
 
@@ -44,7 +44,7 @@ sudo dpkg -i xxx.deb
 ```
 #### Run
 ```bash
-/etc/Mulimg_viewer/main
+/etc/MulimgViewer/main
 
 ```
 ## 3. window
@@ -55,38 +55,38 @@ An exe file has been packaged and tested under win10. You can also download the 
 
 **Before** you may need to open multiple images, compare them one by one, find the image in the folder, and copy it to another place.
 
-**Now** just use the Mulimg_viewer, **save the contrast image pair to the local with one click**!
+**Now** just use the MulimgViewer, **save the contrast image pair to the local with one click**!
 
 Picture selection uses copy by default, and select `Move file` to cut. Picture selection function: `Parallel auto` or `Parallel manual`, turn off `Parallel+Sequential`.
 
 
 ### Example 2: Parallel zoom
 
-Mulimg_viewer **supports automatic splicing and saving, and supports parallel zooming**!
+MulimgViewer **supports automatic splicing and saving, and supports parallel zooming**!
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f7.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f7.jpg)
 
 At the same time, it supports drawing a frame at any position (press and move the left mouse button), and zoom in multiple frames in parallel (click the right mouse button to generate a new frame).
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f11.gif)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
 
 ### Example 3: Dataset browsing, paired data
-How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using Mulimg_viewer, **just click 10 times** to complete! Similarly. Mulimg_viewer also can conveniently browse and compare paired data.
+How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete! Similarly. MulimgViewer also can conveniently browse and compare paired data.
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f8.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
 
 ### Example 4: Support images browsing through remote mounting directory
-After mounting the directory of the remote server, select the directory in Mulimg_viewer to complete the picture browsing. 
+After mounting the directory of the remote server, select the directory in MulimgViewer to complete the picture browsing. 
 
 For example: use ubuntu's file manager `nautilus`, `stfp://10.8.0.4` to connect to the server.
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f9.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg)
 
 ### Example 5: Support click to rotate
 
 While splicing multiple pictures, click the left mouse button to complete the picture rotation.
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f10.gif)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
 
 ## 5. Instructions
 
@@ -139,7 +139,7 @@ different pictures.
 
 4 is **custom mode**, importing picture lists from txt, csv files. Support csv file multi-line multi-column display. If you need automatic arrangement, set `Num per img` to -1.
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f1.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
 
 ### 5.3.2 Output mode:
 
@@ -149,7 +149,7 @@ Select: Save the currently browsed images to different folders, the default is c
 
 Magnifer: Save the magnified image separately to facilitate the user's post-processing.
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f2.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg)
 
 ### 5.3.3 Image Arrangement Automation
 
@@ -176,12 +176,12 @@ Crop: Image size is the smallest size in a group of images, crop mode (maintain 
 
 Resize: The image size is the average size in a group of images, zoom mode (do not maintain the original pixel resolution)
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f3.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg)
 
 
 ### 5.3.8 Image gap
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f12.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f12.jpg)
 
 ### 5.3.9 Image Fill
 
@@ -189,7 +189,7 @@ Support multiple color filling. Support background filling **transparent**. **Al
 
 ### 5.3.10 Parallel manual mode supports path import and save
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f4.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg)
 
 ### 5.3.11 Independent display and output size
 
@@ -204,7 +204,7 @@ This function can ensure that the displayed scale is independent of the output.
 
 1. Click the zoom in button
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f5.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
 
 2. The mouse changes to a cross cursor and draw a frame on the first picture in the upper left corner
 3. Press and hold the left mouse button, select the zoomed area, release the left mouse button, the zoomed result will be displayed
@@ -228,7 +228,7 @@ Move the slider to realize coarse positioning.
 2. View the picture to display the serial number
 3. Enter the serial number and press Enter
 
-![image](https://github.com/nachifur/Mulimg_viewer/blob/master/img/f13.jpg)
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg)
 
 ## 6. Attention
 
@@ -260,11 +260,11 @@ nothingeasy: improvement opinions-(input method, new addition: import and storag
 ## 10. Cite This Project
 If you use this project in your research please use the following BibTeX entry.
 ```
-@misc{Mulimgviewer2020,
+@misc{MulimgViewer2020,
   author =       {Jiawei Liu},
-  title =        {{Mulimg viewer: A multi-image viewer for image comparison and image stitching}},
-  howpublished = {\url{https://github.com/nachifur/Mulimg_viewer}},
+  title =        {{MulimgViewer: A multi-image viewer for image comparison and image stitching}},
+  howpublished = {\url{https://github.com/nachifur/MulimgViewer}},
   year =         {2020}
 }
 ```
-[![HitCount](http://hits.dwyl.com/nachifur/Mulimg_viewer.svg)](http://hits.dwyl.com/nachifur/Mulimg_viewer)
+[![HitCount](http://hits.dwyl.com/nachifur/MulimgViewer.svg)](http://hits.dwyl.com/nachifur/MulimgViewer)
