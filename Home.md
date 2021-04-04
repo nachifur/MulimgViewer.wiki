@@ -98,7 +98,7 @@ Using the auto-save function, you can resize pictures in batches. operating:
 4. Set Truth resolution to a fixed size, for example: 256,256
 5. Click save 💾️
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f14.jpg)
+<img width="512" height="512" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f14.jpg"/>
 
 ## 5. Instructions
 
