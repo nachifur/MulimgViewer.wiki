@@ -8,6 +8,7 @@ Features：
 * Multi-frame parallel zoom
 * Tap to rotate
 * Support remote directory
+* Batch resize pictures
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f6.gif)
 
@@ -88,6 +89,17 @@ While splicing multiple pictures, click the left mouse button to complete the pi
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
 
+### Example 6: Batch resize pictures
+Using the auto-save function, you can resize pictures in batches. operating:
+
+1. Input mode selection: Sequential, select input folder
+2. Select the output directory to save the file
+3. Check Auto save all
+4. Set Truth resolution to a fixed size, for example: 256,256
+5. Click save 💾️
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f14.jpg)
+
 ## 5. Instructions
 
 ## 5.1 Operation Process
@@ -166,7 +178,7 @@ At this time, you need to select `Parallel+Sequential`, you can display the firs
 
 ### 5.3.6 Auto save
 
-Tick ​​auto save, click save 💾️
+Tick ​​auto save `Auto save all`, click save 💾️
 
 ### 5.3.7 Image size normalization
 
@@ -238,7 +250,7 @@ Move the slider to realize coarse positioning.
 2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2...
 
 ### 6.2 Multi-image stitching, large pixels, window size issues
-1. You can maximize the window, or close `Auto layout`.
+1. You can close `Auto layout`, and maximize the window.
 2. Adjust the `Show scale`, 0.2, 0.2 zoom out, 2, 2 zoom in.
 3. Change `Truth resolution`, resize all photos to the same size, **friendly browsing**.
 
