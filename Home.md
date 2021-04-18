@@ -5,7 +5,7 @@ convenient for image comparison, image pair selection, and image stitching.
 
 Features：
 * Parallel display of multi-path folders
-* Multi-frame parallel zoom
+* Multi-box parallel zoom
 * Tap to rotate
 * Support remote directory
 * Batch resize pictures
@@ -67,7 +67,7 @@ MulimgViewer **supports automatic splicing and saving, and supports parallel zoo
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f7.jpg)
 
-At the same time, it supports drawing a frame at any position (press and move the left mouse button), and zoom in multiple frames in parallel (click the right mouse button to generate a new frame).
+At the same time, it supports drawing a box at any position (press and move the left mouse button), and zoom in multiple boxes in parallel (click the right mouse button to generate a new box).
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
 
@@ -218,9 +218,9 @@ This function can ensure that the displayed scale is independent of the output.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
 
-2. The mouse changes to a cross cursor and draw a frame on the first picture in the upper left corner
+2. The mouse changes to a cross cursor and draw a box on the first picture in the upper left corner
 3. Press and hold the left mouse button, select the zoomed area, release the left mouse button, the zoomed result will be displayed
-4. Right mouse button to achieve multi-frame zoom
+4. Right mouse button to achieve multi-box zoom
 
 **Tip**:
 
@@ -228,8 +228,8 @@ This function can ensure that the displayed scale is independent of the output.
 2. `🔍️Scale`, the default is `-1,1`, and the scale is automatically set.
 3. You can select `Vertical`, `Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image.
 4. `🔍️Scale`, supports custom magnification, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
-5. Set `Draw line width` to 0 to hide the frame.
-6. The unit of `Draw line width` is pixel, and the line width remains unchanged under all zooming. If the width of the displayed frame is appropriate when `Show scale` is `0.1,0.1` and `Output scale` is `1,1`, then the width of the output frame may be smaller than the image size.
+5. Set `Draw line width` to 0 to hide the box.
+6. The unit of `Draw line width` is pixel, and the line width remains unchanged under all zooming. If the width of the displayed box is appropriate when `Show scale` is `0.1,0.1` and `Output scale` is `1,1`, then the width of the output box may be smaller than the image size.
 
 ### 5.3.13 Automatic adjustment of window size
 Just close `Auto layout`.
@@ -266,7 +266,7 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Add delete function (perfect filter function)
 - [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
 - [x] Each image can be rotated after clicking
-- [x] Add multi-frame zoom function (@JuZiSYJ provides suggestions for improvement)
+- [x] Add multi-box zoom function (@JuZiSYJ provides suggestions for improvement)
 ## 9. Acknowledgements
 nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
 ## 10. Cite This Project
