@@ -144,12 +144,13 @@ Use the up, down, left, and right of the keyboard to move the image in the image
 
 ### 5.3.1 Input mode
 
-1 is the **Serial View** mode. There are different pictures in a folder with different names, which are used to stitch these pictures.
+`Sequential` is a **Serial browsing** mode. There are different pictures with different names in a folder, which are used for splicing pictures.
 
-2 and 3 are in the **Parallel View** mode, you need to ensure that the pictures under each subfolder have the same name for comparison of 
-different pictures.
+`Parallel auto` and `Parallel manual` are **Parallel browsing** mode (the names of subfolders are different), you need to ensure that the names of the pictures under each subfolder are the same for different pictures comparison.
 
-4 is **custom mode**, importing picture lists from txt, csv files. Support csv file multi-line multi-column display. If you need automatic arrangement, set `Num per img` to -1.
+`Image File List` is a **custom mode**, importing image lists from txt, csv files. Support csv file multi-line and multi-column display.
+
+If you need automatic arrangement, set `Num per img` to -1.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
 
