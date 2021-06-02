@@ -71,6 +71,12 @@ At the same time, it supports drawing a box at any position (press and move the 
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
 
+Fine-tuning the box: (Note: After opening the `Move box`, you cannot draw a frame by pressing and holding the left mouse button to move)
+1. Select `Move box`
+2. Click the left mouse button to select the existing magnification box
+3. Then use the keyboard up, down, left, and right to fine-tune the magnifying frame
+4. Close the `Move box`.
+
 ### Example 3: Dataset browsing, paired data
 How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete! Similarly. MulimgViewer also can conveniently browse and compare paired data.
 
