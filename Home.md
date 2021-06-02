@@ -77,6 +77,11 @@ Fine-tuning the box: (Note: After opening the `Move box`, you cannot draw a fram
 3. Then use the keyboard up, down, left, and right to fine-tune the magnifying frame
 4. Close the `Move box`.
 
+Clear the magnifying box:
+1. Close `Move box`
+2. Double-click the picture with the left mouse button
+3. `Ctrl+R` refreshes the display
+
 ### Example 3: Dataset browsing, paired data
 How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete! Similarly. MulimgViewer also can conveniently browse and compare paired data.
 
