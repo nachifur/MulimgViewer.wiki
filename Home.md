@@ -18,38 +18,19 @@ Features：
 
 Your star is my biggest support for developing and improving this project!
 
-## 2. Ubuntu
-It is recommended to use conda installation, `pip install wxpython` may fail.
-### 2.1 Install and run using source code
-#### Install
+## 2. Python source code operation
+After v3.9.1, only Windows-10 package (amd64) will be provided. Other environments can use source code to run. It is recommended to use Python 3.6 or above.
+**pip installation:**
 ```bash
-sudo apt-get install build-essential libgtk-3-dev
-/usr/bin/pip3 install wxpython pillow pytest-shutil
+pip install wxpython pillow pytest-shutil
 ```
-#### Run
+**run:**
 ```python
 python3 main.py
 ```
 
-Error: Failed to open file “/home/liu/.local/share/recently-used.xbel
-
-Solution: 
-```bash
-sudo chmod 777 * -R /home/liu/.local/share
-```
-### 2.2 Install and run using deb package
-The deb package has been released and has been tested on Ubuntu 18.04 (before v3) or ubuntu 20.04 (after v3.1).
-#### Install
-```bash
-sudo dpkg -i xxx.deb
-```
-#### Run
-```bash
-/etc/MulimgViewer/main
-
-```
-## 3. window
-An exe file has been packaged and tested under win10. You can also download the source code and run `main.py`.
+## 3. Windows-10
+Run the exe file directly. You can also download the source code and run `main.py`. 
 
 ## 4. Application
 ### Example 1: Parallel browsing, selection and saving
