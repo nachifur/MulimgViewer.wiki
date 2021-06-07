@@ -212,12 +212,12 @@ This function can ensure that the displayed scale is independent of the output.
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
 
 2. The mouse changes to a cross cursor and draw a box on the first picture in the upper left corner
-3. Press and hold the left mouse button, select the zoomed area, release the left mouse button, the zoomed result will be displayed
-4. Right mouse button to achieve multi-box zoom
+3. Select the magnified area: press and hold the left mouse button to select the zoomed area, then release the left mouse button, and the zoomed result will be displayed
+4. Add new box: press right mouse button to achieve multi-box zoom
 
 **Tip**:
 
-1. The size of the default zoomed-in result is the same as the original picture. Turn off `🔍️Keep size` to get the zoomed result of **any aspect ratio**.
+1. Turn on `🔍️Keep size`, you can get the same zoom result as the original picture's aspect ratio. 
 2. `🔍️Scale`, the default is `-1,1`, and the scale is automatically set.
 3. You can select `Vertical`, `Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image.
 4. `🔍️Scale`, supports custom magnification, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
