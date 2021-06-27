@@ -59,9 +59,11 @@ Fine-tuning the box: (Note: After opening the `Select box`, you cannot draw a fr
 4. Close the `Select box`.
 
 Clear the magnifying box:
+
 method 1:
 1. Select `Select box`, keyboard `Del`, delete specific `box`
 2. Close `Select box`, keyboard `Del`, delete all `box`
+
 Method 2: 
 1. Close `Select box`
 2. Double-click the picture with the left mouse button
