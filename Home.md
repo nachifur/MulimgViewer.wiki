@@ -52,14 +52,18 @@ At the same time, it supports drawing a box at any position (press and move the 
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
 
-Fine-tuning the box: (Note: After opening the `Move box`, you cannot draw a frame by pressing and holding the left mouse button to move)
-1. Select `Move box`
+Fine-tuning the box: (Note: After opening the `Select box`, you cannot draw a frame by pressing and holding the left mouse button to move)
+1. Select `Select box`
 2. Click the left mouse button to select the existing magnification box
 3. Then use the keyboard up, down, left, and right to fine-tune the magnifying frame
-4. Close the `Move box`.
+4. Close the `Select box`.
 
 Clear the magnifying box:
-1. Close `Move box`
+method 1:
+1. Select `Select box`, keyboard `Del`, delete specific `box`
+2. Close `Select box`, keyboard `Del`, delete all `box`
+Method 2: 
+1. Close `Select box`
 2. Double-click the picture with the left mouse button
 3. `Ctrl+R` refreshes the display
 
