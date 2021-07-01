@@ -70,7 +70,7 @@ Method 2:
 3. `Ctrl+R` refreshes the display
 
 ### Example 3: Dataset browsing, paired data
-How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete! Similarly. MulimgViewer also can conveniently browse and compare paired data.
+How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete!  MulimgViewer also can conveniently browse and compare paired data.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
 
