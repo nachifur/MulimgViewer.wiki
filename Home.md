@@ -266,8 +266,13 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
 - [x] Each image can be rotated after clicking
 - [x] Add multi-box zoom function (@JuZiSYJ provides suggestions for improvement)
+- [ ] Add titile for each image (@Faberman provides suggestions for improvement)
+- [ ] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
+
 ## 9. Acknowledgements
 nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
+JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom)
+Faberman: Suggestions for improvement-(add titile for each image + magnified image  1:1 output) 
 ## 10. Cite This Project
 If you use this project in your research please use the following BibTeX entry.
 ```
