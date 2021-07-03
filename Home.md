@@ -1,25 +1,25 @@
 # MulimgViewer
 ## 1. Introduction
-[MulimgViewer](https://github.com/nachifur/MulimgViewer) is a multi-image viewer that can view multiple images in one interface, which is 
-convenient for image comparison, image pair selection, and image stitching.
+[MulimgViewer](https://github.com/nachifur/MulimgViewer) is an image viewer, which is capable of displaying multiple images in one window. It is very useful for image comparison, selection and stitching.
 
-Features：
-* Parallel display of multi-path folders
-* Multi-box parallel zoom
-* Tap to rotate
-* Support remote directory
-* Batch resize pictures
+Features:
+* Loading images from multiple folders and displaying them side by side
+* Simultaneous magnification of multiple selected areas
+* Image rotation
+* Remote directory support
+* Bulk image resizing
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f6.gif)
 
-**Download link**： [Provide Ubuntu and Windows software packages (amd64)](https://github.com/nachifur/MulimgViewer/releases). Other environments can use source code to run. It is recommended to use Python 3.6 or higher.
+**Download link**: [Windows 10 binary package (amd64)](https://github.com/nachifur/MulimgViewer/releases)
 
-**Test image folder download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
+**Test images pack download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
 
-Your star is my biggest support for developing and improving this project!
+Your star is my biggest support in developing and improving this project!
 
-## 2. Python source code operation
-After v3.9.1, only Windows-10 package (amd64) will be provided. Other environments can use source code to run. It is recommended to use Python 3.6 or above.
+## 2. Python source code usage
+After v3.9.1 only Windows 10 binary package (amd64) will be provided. But you can still use the source code to run the tool on other platforms. It is recommended to use Python 3.6 or newer.
+
 **pip installation:**
 ```bash
 pip install wxpython pillow pytest-shutil
@@ -29,102 +29,99 @@ pip install wxpython pillow pytest-shutil
 python3 main.py
 ```
 
-## 3. Windows-10
-Run the exe file directly. You can also download the source code and run `main.py`. 
+## 3. Windows 10
+Execute the provided binary file directly. Or download the source code and run `main.py`. 
 
-## 4. Application
-### Example 1: Parallel browsing, selection and saving
+## 4. Application Scenarios
+### Example 1: Parallel image browsing, selection and saving
 
-**Before** you may need to open multiple images, compare them one by one, find the image in the folder, and copy it to another place.
+**Previously**, you had to open each image separately, compare them one by one, then find the specific images in a folder and copy them to another place.
 
-**Now** just use the MulimgViewer, **save the contrast image pair to the local with one click**!
+**Now** you can use MulimgViewer to load and display all the images from multiple directories at once, then **export the image pairs with one click**!
 
-Picture selection uses copy by default, and select `Move file` to cut. Picture selection function: `Parallel auto` or `Parallel manual`, turn off `Parallel+Sequential`.
-
+In `Select` output mode images will be copied by default, and moved if `Move file` option is selected. Use `Select` output mode with `Parallel Auto` or `Parallel Manual` input modes and disabled `Parallel+Sequential` option.
 
 ### Example 2: Parallel zoom
 
-MulimgViewer **supports automatic splicing and saving, and supports parallel zooming**!
+MulimgViewer **supports automatic image stitching, saving and magnification in parallel**!
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f7.jpg)
 
-At the same time, it supports drawing a box at any position (press and move the left mouse button), and zoom in multiple boxes in parallel (click the right mouse button to generate a new box).
+You can select any part of the image to magnify that area. Click `Zoom 🔍`, then click the left mouse button and draw a rectangle. Also you can duplicate the selection (click the right mouse button) and view all magnified areas simultaneously.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
 
-Fine-tuning the box: (Note: After opening the `Select box`, you cannot draw a frame by pressing and holding the left mouse button to move)
-1. Select `Select box`
-2. Click the left mouse button to select the existing magnification box
-3. Then use the keyboard up, down, left, and right to fine-tune the magnifying frame
-4. Close the `Select box`.
+**Adjust the position of the selection:**
+1. Check `Select box`;
+2. Position the mouse pointer inside the selection border and click the left mouse button to select it;
+3. Use the keyboard arrow keys to adjust the position of the selection;
+4. Uncheck `Select box`.
 
-Clear the magnifying box:
+Note: After selecting `Select box` option you cannot make a new selection by pressing the left mouse button, but you can still duplicate an exsisting selection by pressing the right mouse button.
 
-method 1:
-1. Select `Select box`, keyboard `Del`, delete specific `box`
-2. Close `Select box`, keyboard `Del`, delete all `box`
+**Clear a selection:**
+
+Method 1:
+1. Check `Select box`, click the left mouse button on a selection, press `Del` to clear the chosen selection;
+2. Unheck `Select box`, press `Del` to clear all selections.
 
 Method 2: 
-1. Close `Select box`
-2. Double-click the picture with the left mouse button
-3. `Ctrl+R` refreshes the display
+1. Uncheck `Select box`;
+2. Double-click the left mouse button on the image;
+3. Press `Ctrl+R` to clear all the selections and refresh the view.
 
-### Example 3: Dataset browsing, paired data
-How long does it take to browse a Dataset of **1,000 images**? Show 100 pictures at a time using MulimgViewer, **just click 10 times** to complete!  MulimgViewer also can conveniently browse and compare paired data.
+### Example 3: Dataset browsing, paired images
+How long does it take to browse a dataset of 1,000 images? Display 100 images at once using MulimgViewer — you will be all set in 10 clicks! MulimgViewer makes it easy to view and compare paired images.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
 
-### Example 4: Support images browsing through remote mounting directory
-After mounting the directory of the remote server, select the directory in MulimgViewer to complete the picture browsing. 
+### Example 4: Browse images in a remote directory
+After mounting a remote directory you can open that directory in MulimgViewer to view the images. 
 
-For example: use ubuntu's file manager `nautilus`, `stfp://10.8.0.4` to connect to the server.
+In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg)
 
-### Example 5: Support click to rotate
+### Example 5: Click to rotate
 
-While splicing multiple pictures, click the left mouse button to complete the picture rotation.
+Click `Rotate ↷`, then click the left mouse button to rotate an image.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
 
-### Example 6: Batch resize pictures
-Using the auto-save function, you can resize pictures in batches. operating:
+### Example 6: Batch image resizing
+It is possible to batch resize images using the auto-save function. Step-by-step instructions:
 
-1. Input mode selection: Sequential, select input folder
-2. Select the output directory to save the file
-3. Check Auto save all
-4. Set Truth resolution to a fixed size, for example: 256,256
-5. Click save 💾️
+1. Input mode: `Sequential`. Choose the input directory;
+2. Choose the output directory;
+3. Check `Auto save all`;
+4. Set `Truth resolution` to a fixed size, for example `256,256`;
+5. Click `Save 💾️`.
 
 <img width="512" height="512" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f14.jpg"/>
 
-## 5. Instructions
+## 5. Usage Instructions
 
-## 5.1 Operation Process
-1. Fill in the layout parameters in **Setting**: row (several pictures in a row), num per img (a picture consists of several sub-pictures), col (a column has several pictures)
-2. File->Input path, select **input mode**
+## 5.1 Process Flow
+1. Fill in the layout parameters in the **Settings** panel: row (number of images in a row), num per img (number of sub-images that will be combined into a single image), col (number of images in a column).
+2. File->Open, select **input mode**:
 
-    2.1. Sequential: Multiple pictures in a folder.
+    2.1. Sequential: Multiple images in one folder.
 
-    2.2. Parallel auto: A folder with multiple subfolders. Each subfolders contain multiple pictures.
+    2.2. Parallel Auto: One folder with several subfolders, each subfolder contains multiple images.
 
-    2.3. Parallel manual: Manually select multiple folders.
+    2.3. Parallel Manual: Manually select multiple folders.
     
-    2.4. Image file list: Import image list file from a .txt/.csv file.
+    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV).
 
-3. At this time, the picture is displayed on the panel, you can use **next, previous** to view the next and previous pictures
-4. File->Out path, **Select the output path**. The output folder's name is the same as input folder. When conficts occur, it will become the name + number when saving.
+3. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
+4. File->Output path, **Select the output path**. By default the output folder name is the same as input folder name. If a conflict occurs, then it will be changed to name + number.
 
-## 5.2 Shortcut keys
-Enter the path:
-
-    Sequential: Ctrl+E
-
-    Parallel auto: Ctrl+A
-
-    Parallel manual: Ctrl+M
-    
-    Image file list: Ctrl+F
+## 5.2 Keyboard shortcuts
+Input path:
+* Sequential: Ctrl+E
+* Parallel Auto: Ctrl+A
+* Parallel Manual: Ctrl+M
+* Image File List: Ctrl+F
 
 Output path: Ctrl+O
 
@@ -136,128 +133,128 @@ Save: Ctrl+S
 
 Refresh: Ctrl+R
 
-Use the up, down, left, and right of the keyboard to move the image in the image panel.
+Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
 
-## 5.3 Function introduction
+## 5.3 Functionality description
 
 ### 5.3.1 Input mode
 
-`Sequential` is a **Serial browsing** mode. There are different pictures with different names in a folder, which are used for splicing pictures.
+`Sequential` is a **serial browsing** mode. It is used to display and stitch multiple images with different filenames contained in a single folder.
 
-`Parallel auto` and `Parallel manual` are **Parallel browsing** mode (the names of subfolders are different), you need to ensure that the names of the pictures under each subfolder are the same for different pictures comparison.
+`Parallel Auto` and `Parallel Manual` are **parallel browsing** modes (subfolders with different names). In order to compare the images, each folder or subfolder must contain the images with the same filenames.
 
-`Image File List` is a **custom mode**, importing image lists from txt, csv files. Support csv file multi-line and multi-column display.
+`Image File List` is a **custom mode**. You can import a list of images from TXT or CSV file. CSV supports multi-line and multi-column mode.
 
-If you need automatic arrangement, set `Num per img` to -1.
+For automatic image arrangement set `Num per img` to `-1`.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
 
-### 5.3.2 Output mode:
+### 5.3.2 Output mode
 
-Stitch: Save the stitched image to the *stitch_images* directory
+`Stitch`: Save the stitched image to the *stitch_images* directory.
 
-Select: Save the currently browsed images to different folders, the default is copy mode, select `Move file` as cut mode.
+`Select`: Save the currently displaying images to a different folder. By default the images will be copied to a new location, you can select `Move file` to move them instead.
 
-Magnifer: Save the magnified image separately to facilitate the user's post-processing.
+`Magnifer`: Save all the magnified areas separately.
+
+Other modes are just the different combinations of the three modes listed above.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg)
 
-### 5.3.3 Image Arrangement Automation
+### 5.3.3 Automatic image arrangement
 
-Default: `Num per img` = -1, then it is the program **automatic layout mode**. `Num per img` means that several images are combined into one image.
+By default `Num per img = -1` and this is an **automatic layout mode**. `Num per img` means that several images are combined into a single image.
 
-### 5.3.4 Cancel image arrangement automation
+### 5.3.4 Disable automatic image arrangement
 
-When `num per img` = 1 or >1, the image layout is in **manual mode**, then `row` and `col` can be adjusted.
+If `Num per img = 1` or `>1`, then the image layout is in **manual mode**. In this mode `row` and `col` numbers can be adjusted.
 
-### 5.3.5. Serial display in parallel mode
+### 5.3.5. Sequential browsing in a parallel mode
 
-At this time, you need to select `Parallel+Sequential`, you can display the first n pictures of folders 1-12 at the same time, n can be set by `Num per img`.
-
+By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
 
 ### 5.3.6 Auto save
 
-Tick ​​auto save `Auto save all`, click save 💾️
+Select `Auto save all`, then click `Save 💾️`.
 
 ### 5.3.7 Image size normalization
 
-Fill: The image size is the largest size in a group of images, the filling mode (maintain the original pixel resolution)
+`Fill`: Image size is the largest image in a group, filling mode (keep the original pixel resolution).
 
-Crop: Image size is the smallest size in a group of images, crop mode (maintain original pixel resolution)
+`Crop`: Image size is the smallest image in a group, cropping mode (keep the original pixel resolution).
 
-Resize: The image size is the average size in a group of images, zoom mode (do not maintain the original pixel resolution)
+`Resize`: Image size is an average size of all the images in a group, scaling mode (don't keep the original pixel resolution).
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg)
 
-
-### 5.3.8 Image gap
+### 5.3.8 Gap between images
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f12.jpg)
 
-### 5.3.9 Image Fill
+### 5.3.9 Color fill
 
-Support multiple color filling. Support background filling **transparent**. **Also support foreground transparency adjustment**.
+You can use custom background and foreground colors and transparency.
 
-### 5.3.10 Parallel manual mode supports path import and save
+### 5.3.10 Parallel Manual mode supports file list import and export
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg)
 
-### 5.3.11 Independent display and output size
+### 5.3.11 Independent display and output sizes
 
-This function can ensure that the displayed scale is independent of the output.
+This feature provides independent view and output scales.
 
 **Application scenario**:
-1. When browsing and displaying 100 images at the same time, the screen can’t fit, just use `Show scale` to zoom
-2. The saved pictures caused by 100 stitching are very large, and the file size can be easily controlled by using `Output scale`
+1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Show scale` to shrink the images.
+2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Output scale`.
 
 ### 5.3.12 Parallel zoom
-**operating**:
+**Process Flow**:
 
-1. Click the zoom in button
+1. Click `Zoom`;
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
 
-2. The mouse changes to a cross cursor and draw a box on the first picture in the upper left corner
-3. Select the magnified area: press and hold the left mouse button to select the zoomed area, then release the left mouse button, and the zoomed result will be displayed
-4. Add new box: press right mouse button to achieve multi-box zoom
+2. Mouse pointer will be turned into a crosshair cursor. Now you can make a selection;
+3. To make a selection press and hold the left mouse button, drag mouse to draw a rectangle and then release the button — a magnified area will be displayed;
+4. Click the right mouse button to duplicate the selection.
 
-**Tip**:
+**Tips**:
 
-1. Turn on `🔍️Keep size`, you can get the same zoom result as the original picture's aspect ratio. 
-2. `🔍️Scale`, the default is `-1,1`, and the scale is automatically set.
-3. You can select `Vertical`, `Crtl+R` to refresh the display, and place the enlarged image on the left side of the original image.
-4. `🔍️Scale`, supports custom magnification, the maximum size does not exceed the original image size. For example: `3,3`, zoom in 3 times of length and width.
-5. Set `Draw line width` to 0 to hide the box.
-6. The unit of `Draw line width` is pixel, and the line width remains unchanged under all zooming. If the width of the displayed box is appropriate when `Show scale` is `0.1,0.1` and `Output scale` is `1,1`, then the width of the output box may be smaller than the image size.
+1. `🔍️Keep size` — keep the image and the magnified area aspect ratios the same.
+2. `🔍️Scale` by default is set to `-1,1`, which means the scaling factor will be chosen automatically.
+3. Select `Vertical`, then press `Crtl+R` to place the magnified area on the right side of the original image.
+4. Use `🔍️Scale` to change the magnification factor, but keep in mind that the maximum size will not exceed the original image size. For example, `3,3` means enlargement by a scale factor of 3.
+5. Set `Draw line width` to 0 to hide the selection border.
+6. `Draw line width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Show scale` is set to `0.1,0.1` and `Output scale` is set to `1,1`, then it will probably be much thinner in the output image.
 
-### 5.3.13 Automatic adjustment of window size
-Just close `Auto layout`.
+### 5.3.13 Automatic window size adjustment
+Enable `Auto layout` for automatic window resizing.
 
-### 5.3.14 Browse pictures, precise positioning
-Move the slider to realize coarse positioning.
-1. `Help`->`Index table`
-2. View the picture to display the serial number
-3. Enter the serial number and press Enter
+### 5.3.14 Browse images, precise positioning
+Move the slider for coarse positioning.
+1. `Help`->`Index Table`;
+2. Find the serial number of the image;
+3. Enter the serial number and press Enter.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg)
 
-## 6. Attention
+## 6. Important information and useful tips
 
 ### 6.1 Parallel mode
 
-1. Use the multi-image browsing mode (Parallel manual and Parallel auto), and the image names in the compared folders need to be the same!
-2. Naming of subfolders. If it is 0,1,2...10,11, it needs to be changed to 00,01,02,...10,11. Because it will become: 0,1,10,11,2...
+1. Make sure that image filenames in all folders/subfolders are the same when using the multi-image modes (Parallel Manual and Parallel Auto).
+2. Subfolder naming is also important. If the names are 0,1,2...10,11, then you should change them to 00,01,02...10,11. Otherwise MulimgViewer will sort them as 0,1,10,11,2...
 
-### 6.2 Multi-image stitching, large pixels, window size issues
-1. You can close `Auto layout`, and maximize the window.
-2. Adjust the `Show scale`, 0.2, 0.2 zoom out, 2, 2 zoom in.
-3. Change `Truth resolution`, resize all photos to the same size, **friendly browsing**.
+### 6.2 Multi-image stitching, high resolution images, window size issues
+1. Disable `Auto layout` and maximize the window.
+2. Adjust `Show scale` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
+3. Set `Truth resolution` to resize all the images to the same size for your viewing convenience.
 
 ## 7. License
 https://www.gnu.org/licenses/gpl-3.0.en.html
 
 ## 8. Future enhancements
-Thanks for your comments! You can express your opinions in issues and thank you for adopting them! If you want to cooperate with me in development, please contact me!
+Thanks for your comments! Leave your suggestions, ideas and feedback in the issues, and I will try to implement the most useful ones! If you want to cooperate with me in development, please contact me!
 - [x] Add precise positioning (currently there is a slider)
 - [x] Add image index view to facilitate precise positioning
 - [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
@@ -266,7 +263,7 @@ Thanks for your comments! You can express your opinions in issues and thank you 
 - [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
 - [x] Each image can be rotated after clicking
 - [x] Add multi-box zoom function (@JuZiSYJ provides suggestions for improvement)
-- [ ] Add titile for each image (@Faberman provides suggestions for improvement)
+- [ ] Add title for each image (@Faberman provides suggestions for improvement)
 - [ ] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
 
 ## 9. Acknowledgements
