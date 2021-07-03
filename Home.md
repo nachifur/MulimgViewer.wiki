@@ -114,7 +114,7 @@ It is possible to batch resize images using the auto-save function. Step-by-step
     2.4. Image File List: Import images according to a given list of filenames (TXT, CSV).
 
 3. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
-4. File->Output path, **Select the output path**. By default the output folder name is the same as input folder name. If a conflict occurs, then it will be changed to name + number.
+4. File->Output path, **Select the output path**.
 
 ## 5.2 Keyboard shortcuts
 Input path:
