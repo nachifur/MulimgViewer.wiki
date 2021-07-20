@@ -287,4 +287,4 @@ GPL-3.0 License：https://www.gnu.org/licenses/gpl-3.0.en.html
 **Additiona terms of use**
 
 - Personal use is allowed. 
-- Contact Jiawei Liu for commercial use (liujiawei18@mails.ucas.ac.cn).
+- Contact liujiawei18@mails.ucas.ac.cn for commercial use.
