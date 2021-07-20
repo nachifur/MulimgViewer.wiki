@@ -26,11 +26,11 @@ pip install wxpython pillow pytest-shutil
 ```
 **run:**
 ```python
-python3 main.py
+python3 MulimgViewer.py
 ```
 
 ## 3. Windows 10
-Execute the provided binary file directly. Or download the source code and run `main.py`. 
+Execute the provided binary file directly. Or download the source code and run `MulimgViewer.py`. 
 
 ## 4. Application Scenarios
 ### Example 1: Parallel image browsing, selection and saving
