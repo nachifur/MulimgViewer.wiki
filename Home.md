@@ -280,9 +280,11 @@ If you use this project in your research please use the following BibTeX entry.
 ```
 
 ## 10. Terms of use
-### 10.1 License 
+**License**
+
 GPL-3.0 License：https://www.gnu.org/licenses/gpl-3.0.en.html
 
-### 10.2 Additiona terms of use
+**Additiona terms of use**
+
 - Personal use is allowed. 
 - Contact Jiawei Liu for commercial use (liujiawei18@mails.ucas.ac.cn).
