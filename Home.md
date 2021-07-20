@@ -250,10 +250,7 @@ Move the slider for coarse positioning.
 2. Adjust `Show scale` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
 3. Set `Truth resolution` to resize all the images to the same size for your viewing convenience.
 
-## 7. License
-https://www.gnu.org/licenses/gpl-3.0.en.html
-
-## 8. Future enhancements
+## 7. Future enhancements
 Thanks for your comments! Leave your suggestions, ideas and feedback in the issues, and I will try to implement the most useful ones! If you want to cooperate with me in development, please contact me!
 - [x] Add precise positioning (currently there is a slider)
 - [x] Add image index view to facilitate precise positioning
@@ -266,12 +263,12 @@ Thanks for your comments! Leave your suggestions, ideas and feedback in the issu
 - [ ] Add title for each image (@Faberman provides suggestions for improvement)
 - [ ] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
 
-## 9. Acknowledgements
+## 8. Acknowledgements
 * nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
 * JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom)
 * Faberman: Suggestions for improvement-(add titile for each image + magnified image  1:1 output) 
 
-## 10. Cite This Project
+## 9. Cite This Project
 If you use this project in your research please use the following BibTeX entry.
 ```
 @misc{MulimgViewer2020,
@@ -281,4 +278,11 @@ If you use this project in your research please use the following BibTeX entry.
   year =         {2020}
 }
 ```
-[![HitCount](http://hits.dwyl.com/nachifur/MulimgViewer.svg)](http://hits.dwyl.com/nachifur/MulimgViewer)
+
+## 10. Terms of use
+### 10.1 License 
+GPL-3.0 License：https://www.gnu.org/licenses/gpl-3.0.en.html
+
+### 10.2 Additiona terms of use
+- Personal use is allowed. 
+- Contact Jiawei Liu for commercial use (liujiawei18@mails.ucas.ac.cn).
