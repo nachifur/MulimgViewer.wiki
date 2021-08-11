@@ -33,23 +33,190 @@ python3 MulimgViewer.py
 Execute the provided binary file directly. Or download the source code and run `MulimgViewer.py`. 
 
 ## 4. Application Scenarios
-### Example 1: Parallel image browsing, selection and saving
+
+### Example 1: Parallel image browsing
+How long does it take to browse a dataset - CelebA of 202,599 images? Display 1000 images at once using MulimgViewer — you will be all set in 200 clicks! [See details.](#5.2)
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f15.jpg)
+
+### Example 2: Parallel image selection and saving
 
 **Previously**, you had to open each image separately, compare them one by one, then find the specific images in a folder and copy them to another place.
 
 **Now** you can use MulimgViewer to load and display all the images from multiple directories at once, then **export the image pairs with one click**!
 
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Parallel_select.jpg)
+
 In `Select` output mode images will be copied by default, and moved if `Move file` option is selected. Use `Select` output mode with `Parallel Auto` or `Parallel Manual` input modes and disabled `Parallel+Sequential` option.
 
-### Example 2: Parallel zoom
+### Example 3: Parallel zoom
 
 MulimgViewer **supports automatic image stitching, saving and magnification in parallel**!
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f7.jpg)
 
-You can select any part of the image to magnify that area. Click `Zoom 🔍`, then click the left mouse button and draw a rectangle. Also you can duplicate the selection (click the right mouse button) and view all magnified areas simultaneously.
+You can select any part of the image to magnify that area. Click `Zoom 🔍`, then click the left mouse button and draw a rectangle. Also you can duplicate the selection (click the right mouse button) and view all magnified areas simultaneously. [See details.](#5.4.12)
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f11.gif)
+
+### Example 4: Dataset browsing, paired images
+MulimgViewer makes it easy to view and compare paired images.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
+
+### Example 5: Browse images in a remote directory
+After mounting a remote directory you can open that directory in MulimgViewer to view the images. 
+
+In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg)
+
+### Example 6: Click to rotate
+
+Click `Rotate ↷`, then click the left mouse button to rotate an image.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
+
+### Example 7: Batch image resizing
+It is possible to batch resize images using the auto-save function. Step-by-step instructions:
+
+1. Input mode: `Sequential`. Choose the input directory;
+2. Choose the output directory;
+3. Check `Auto save all`;
+4. Set `Truth resolution` to a fixed size, for example `256,256`;
+5. Click `Save 💾️`.
+
+## 5. Usage Instructions
+
+## 5.1 Shortcut bar 
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Shortcut_bar.jpg)
+
+## 5.2 Process Flow <a name="5.2"></a> 
+1. Fill in the layout parameters in the **Settings** panel: row (number of images in a row), num per img (number of sub-images that will be combined into a single image), col (number of images in a column).
+2. File->Open, select **input mode**:
+
+    2.1. Sequential: Multiple images in one folder.
+
+    2.2. Parallel Auto: One folder with several subfolders, each subfolder contains multiple images.
+
+    2.3. Parallel Manual: Manually select multiple folders.
+    
+    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV).
+
+3. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
+4. File->Output path, **Select the output path**.
+
+## 5.3 Keyboard shortcuts
+Input path:
+* Sequential: Ctrl+E
+* Parallel Auto: Ctrl+A
+* Parallel Manual: Ctrl+M
+* Image File List: Ctrl+F
+
+Output path: Ctrl+O
+
+Next: Ctrl+N
+
+Previous Ctrl+L
+
+Save: Ctrl+S
+
+Refresh: Ctrl+R
+
+Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
+
+## 5.4 Functionality description
+
+### 5.4.1 Input mode
+
+`Sequential` is a **serial browsing** mode. It is used to display and stitch multiple images with different filenames contained in a single folder.
+
+`Parallel Auto` and `Parallel Manual` are **parallel browsing** modes (subfolders with different names). In order to compare the images, each folder or subfolder must contain the images with the same filenames.
+
+`Image File List` is a **custom mode**. You can import a list of images from TXT or CSV file. CSV supports multi-line and multi-column mode.
+
+For automatic image arrangement set `Num per img` to `-1`.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
+
+### 5.4.2 Output mode
+
+`Stitch`: Save the stitched image to the *stitch_images* directory.
+
+`Select`: Save the currently displaying images to a different folder. By default the images will be copied to a new location, you can select `Move file` to move them instead.
+
+`Magnifer`: Save all the magnified areas separately.
+
+Other modes are just the different combinations of the three modes listed above.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg)
+
+### 5.4.3 Automatic image arrangement
+
+By default `Num per img = -1` and this is an **automatic layout mode**. `Num per img` means that several images are combined into a single image.
+
+### 5.4.4 Disable automatic image arrangement
+
+If `Num per img = 1` or `>1`, then the image layout is in **manual mode**. In this mode `row` and `col` numbers can be adjusted.
+
+### 5.4.5. Sequential browsing in a parallel mode
+
+By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
+
+### 5.4.6 Auto save
+
+Select `Auto save all`, then click `Save 💾️`.
+
+### 5.4.7 Image size normalization
+
+`Fill`: Image size is the largest image in a group, filling mode (keep the original pixel resolution).
+
+`Crop`: Image size is the smallest image in a group, cropping mode (keep the original pixel resolution).
+
+`Resize`: Image size is an average size of all the images in a group, scaling mode (don't keep the original pixel resolution).
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg)
+
+### 5.4.8 Gap between images
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f12.jpg)
+
+### 5.4.9 Color fill
+
+You can use custom background and foreground colors and transparency.
+
+### 5.4.10 Parallel Manual mode supports file list import and export
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg)
+
+### 5.4.11 Independent display and output sizes
+
+This feature provides independent view and output scales.
+
+**Application scenario**:
+1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Show scale` to shrink the images.
+2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Output scale`.
+
+### 5.4.12 Parallel zoom <a name="5.4.12"></a> 
+**Process Flow**:
+
+1. Click `Zoom`;
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
+
+2. Mouse pointer will be turned into a crosshair cursor. Now you can make a selection;
+3. To make a selection press and hold the left mouse button, drag mouse to draw a rectangle and then release the button — a magnified area will be displayed;
+4. Click the right mouse button to duplicate the selection.
+
+**Tips**:
+
+1. `🔍️Keep size` — keep the image and the magnified area aspect ratios the same.
+2. `🔍️Scale` by default is set to `-1,1`, which means the scaling factor will be chosen automatically.
+3. Select `Vertical`, then press `Crtl+R` to place the magnified area on the right side of the original image.
+4. Use `🔍️Scale` to change the magnification factor, but keep in mind that the maximum size will not exceed the original image size. For example, `3,3` means enlargement by a scale factor of 3.
+5. Set `Draw line width` to 0 to hide the selection border.
+6. `Draw line width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Show scale` is set to `0.1,0.1` and `Output scale` is set to `1,1`, then it will probably be much thinner in the output image.
 
 **Adjust the position of the selection:**
 1. Check `Select box`;
@@ -70,167 +237,10 @@ Method 2:
 2. Double-click the left mouse button on the image;
 3. Press `Ctrl+R` to clear all the selections and refresh the view.
 
-### Example 3: Dataset browsing, paired images
-How long does it take to browse a dataset of 1,000 images? Display 100 images at once using MulimgViewer — you will be all set in 10 clicks! MulimgViewer makes it easy to view and compare paired images.
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
-
-### Example 4: Browse images in a remote directory
-After mounting a remote directory you can open that directory in MulimgViewer to view the images. 
-
-In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg)
-
-### Example 5: Click to rotate
-
-Click `Rotate ↷`, then click the left mouse button to rotate an image.
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
-
-### Example 6: Batch image resizing
-It is possible to batch resize images using the auto-save function. Step-by-step instructions:
-
-1. Input mode: `Sequential`. Choose the input directory;
-2. Choose the output directory;
-3. Check `Auto save all`;
-4. Set `Truth resolution` to a fixed size, for example `256,256`;
-5. Click `Save 💾️`.
-
-<img width="512" height="512" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f14.jpg"/>
-
-## 5. Usage Instructions
-
-## 5.1 Process Flow
-1. Fill in the layout parameters in the **Settings** panel: row (number of images in a row), num per img (number of sub-images that will be combined into a single image), col (number of images in a column).
-2. File->Open, select **input mode**:
-
-    2.1. Sequential: Multiple images in one folder.
-
-    2.2. Parallel Auto: One folder with several subfolders, each subfolder contains multiple images.
-
-    2.3. Parallel Manual: Manually select multiple folders.
-    
-    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV).
-
-3. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
-4. File->Output path, **Select the output path**.
-
-## 5.2 Keyboard shortcuts
-Input path:
-* Sequential: Ctrl+E
-* Parallel Auto: Ctrl+A
-* Parallel Manual: Ctrl+M
-* Image File List: Ctrl+F
-
-Output path: Ctrl+O
-
-Next: Ctrl+N
-
-Previous Ctrl+L
-
-Save: Ctrl+S
-
-Refresh: Ctrl+R
-
-Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
-
-## 5.3 Functionality description
-
-### 5.3.1 Input mode
-
-`Sequential` is a **serial browsing** mode. It is used to display and stitch multiple images with different filenames contained in a single folder.
-
-`Parallel Auto` and `Parallel Manual` are **parallel browsing** modes (subfolders with different names). In order to compare the images, each folder or subfolder must contain the images with the same filenames.
-
-`Image File List` is a **custom mode**. You can import a list of images from TXT or CSV file. CSV supports multi-line and multi-column mode.
-
-For automatic image arrangement set `Num per img` to `-1`.
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
-
-### 5.3.2 Output mode
-
-`Stitch`: Save the stitched image to the *stitch_images* directory.
-
-`Select`: Save the currently displaying images to a different folder. By default the images will be copied to a new location, you can select `Move file` to move them instead.
-
-`Magnifer`: Save all the magnified areas separately.
-
-Other modes are just the different combinations of the three modes listed above.
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg)
-
-### 5.3.3 Automatic image arrangement
-
-By default `Num per img = -1` and this is an **automatic layout mode**. `Num per img` means that several images are combined into a single image.
-
-### 5.3.4 Disable automatic image arrangement
-
-If `Num per img = 1` or `>1`, then the image layout is in **manual mode**. In this mode `row` and `col` numbers can be adjusted.
-
-### 5.3.5. Sequential browsing in a parallel mode
-
-By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
-
-### 5.3.6 Auto save
-
-Select `Auto save all`, then click `Save 💾️`.
-
-### 5.3.7 Image size normalization
-
-`Fill`: Image size is the largest image in a group, filling mode (keep the original pixel resolution).
-
-`Crop`: Image size is the smallest image in a group, cropping mode (keep the original pixel resolution).
-
-`Resize`: Image size is an average size of all the images in a group, scaling mode (don't keep the original pixel resolution).
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg)
-
-### 5.3.8 Gap between images
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f12.jpg)
-
-### 5.3.9 Color fill
-
-You can use custom background and foreground colors and transparency.
-
-### 5.3.10 Parallel Manual mode supports file list import and export
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg)
-
-### 5.3.11 Independent display and output sizes
-
-This feature provides independent view and output scales.
-
-**Application scenario**:
-1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Show scale` to shrink the images.
-2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Output scale`.
-
-### 5.3.12 Parallel zoom
-**Process Flow**:
-
-1. Click `Zoom`;
-
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
-
-2. Mouse pointer will be turned into a crosshair cursor. Now you can make a selection;
-3. To make a selection press and hold the left mouse button, drag mouse to draw a rectangle and then release the button — a magnified area will be displayed;
-4. Click the right mouse button to duplicate the selection.
-
-**Tips**:
-
-1. `🔍️Keep size` — keep the image and the magnified area aspect ratios the same.
-2. `🔍️Scale` by default is set to `-1,1`, which means the scaling factor will be chosen automatically.
-3. Select `Vertical`, then press `Crtl+R` to place the magnified area on the right side of the original image.
-4. Use `🔍️Scale` to change the magnification factor, but keep in mind that the maximum size will not exceed the original image size. For example, `3,3` means enlargement by a scale factor of 3.
-5. Set `Draw line width` to 0 to hide the selection border.
-6. `Draw line width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Show scale` is set to `0.1,0.1` and `Output scale` is set to `1,1`, then it will probably be much thinner in the output image.
-
-### 5.3.13 Automatic window size adjustment
+### 5.4.13 Automatic window size adjustment
 Enable `Auto layout` for automatic window resizing.
 
-### 5.3.14 Browse images, precise positioning
+### 5.4.14 Browse images, precise positioning
 Move the slider for coarse positioning.
 1. `Help`->`Index Table`;
 2. Find the serial number of the image;
