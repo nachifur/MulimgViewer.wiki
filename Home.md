@@ -1,3 +1,18 @@
+<p align="center">
+<a href="https://github.com/nachifur/MulimgViewer" target="_blank">
+<img align="center" alt="multiple images viewer" src="https://github.com/nachifur/MulimgViewer/blob/master/mulimgviewer.ico" />
+</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/nachifur/MulimgViewer/stargazers" target="_blank">
+ <img alt="GitHub stars" src="https://img.shields.io/github/stars/nachifur/MulimgViewer.svg" />
+</a>
+<a href="https://github.com/nachifur/MulimgViewer/releases" target="_blank">
+ <img alt="All releases" src="https://img.shields.io/github/downloads/nachifur/MulimgViewer/total.svg" />
+</a>
+</p>
+
 # MulimgViewer
 ## 1. Introduction
 [MulimgViewer](https://github.com/nachifur/MulimgViewer) is an image viewer, which is capable of displaying multiple images in one window. It is very useful for image comparison, selection and stitching.
@@ -67,9 +82,13 @@ MulimgViewer makes it easy to view and compare paired images.
 ### Example 5: Browse images in a remote directory
 After mounting a remote directory you can open that directory in MulimgViewer to view the images. 
 
-In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
+1. Ubuntu: In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg)
+<img width="500" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f9.jpg"/>
+
+2. win10: After installing WinFsp and [SSHFS-Win](https://github.com/billziss-gh/sshfs-win), fill in the remote server ip in the file explorer, for example: `\\sshfs\user@ip!port`
+
+<img width="500" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f16.jpg"/>
 
 ### Example 6: Click to rotate
 
@@ -138,7 +157,7 @@ Use the keyboard arrow keys (up, down, left, right) to move the image in the ima
 
 For automatic image arrangement set `Num per img` to `-1`.
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg)
+<img width="250" height="150" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg"/>
 
 ### 5.4.2 Output mode
 
@@ -150,7 +169,7 @@ For automatic image arrangement set `Num per img` to `-1`.
 
 Other modes are just the different combinations of the three modes listed above.
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg)
+<img width="250" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f2.jpg"/>
 
 ### 5.4.3 Automatic image arrangement
 
@@ -162,7 +181,13 @@ If `Num per img = 1` or `>1`, then the image layout is in **manual mode**. In th
 
 ### 5.4.5. Sequential browsing in a parallel mode
 
-By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
+By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. 
+
+For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
+
+Modify `row` and `col` to control the two-dimensional arrangement of parallel folders.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Parallel_Sequential.jpg)
 
 ### 5.4.6 Auto save
 
@@ -176,7 +201,7 @@ Select `Auto save all`, then click `Save 💾️`.
 
 `Resize`: Image size is an average size of all the images in a group, scaling mode (don't keep the original pixel resolution).
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg)
+<img width="250" height="150" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg"/>
 
 ### 5.4.8 Gap between images
 
@@ -188,7 +213,7 @@ You can use custom background and foreground colors and transparency.
 
 ### 5.4.10 Parallel Manual mode supports file list import and export
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg)
+<img width="250" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg"/>
 
 ### 5.4.11 Independent display and output sizes
 
@@ -203,7 +228,7 @@ This feature provides independent view and output scales.
 
 1. Click `Zoom`;
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg)
+<img width="50" height="50" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg"/>
 
 2. Mouse pointer will be turned into a crosshair cursor. Now you can make a selection;
 3. To make a selection press and hold the left mouse button, drag mouse to draw a rectangle and then release the button — a magnified area will be displayed;
@@ -246,7 +271,7 @@ Move the slider for coarse positioning.
 2. Find the serial number of the image;
 3. Enter the serial number and press Enter.
 
-![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg)
+<img width="100" height="50" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg"/>
 
 ## 6. Important information and useful tips
 
@@ -254,6 +279,16 @@ Move the slider for coarse positioning.
 
 1. Make sure that image filenames in all folders/subfolders are the same when using the multi-image modes (Parallel Manual and Parallel Auto).
 2. Subfolder naming is also important. If the names are 0,1,2...10,11, then you should change them to 00,01,02...10,11. Otherwise MulimgViewer will sort them as 0,1,10,11,2...
+
+> Recommended file renaming tool:
+>
+> win10: [uTools](https://u.tools/)
+>
+> Ubuntu:
+> 1. purrr.
+> `sudo apt install purrr`
+> 2. Thunar-Bulk Rename Files.
+> `sudo apt install thunar`
 
 ### 6.2 Multi-image stitching, high resolution images, window size issues
 1. Disable `Auto layout` and maximize the window.
