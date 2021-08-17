@@ -305,8 +305,9 @@ Thanks for your comments! Leave your suggestions, ideas and feedback in the issu
 - [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
 - [x] Each image can be rotated after clicking
 - [x] Add multi-box zoom function (@JuZiSYJ provides suggestions for improvement)
+- [x] Remove the box of cropped images (@stefanklut provides suggestions for improvement)
+- [x] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
 - [ ] Add title for each image (@Faberman provides suggestions for improvement)
-- [ ] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
 
 ## 8. Acknowledgements
 * nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
