@@ -313,6 +313,7 @@ Thanks for your comments! Leave your suggestions, ideas and feedback in the issu
 * nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
 * JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom)
 * Faberman: Suggestions for improvement-(add titile for each image + magnified image  1:1 output) 
+* stefanklut: Suggestions for improvement-(Do not display the bounding box of the enlarged image)
 
 ## 9. Cite This Project
 If you use this project in your research please use the following BibTeX entry.
