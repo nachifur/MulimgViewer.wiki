@@ -37,7 +37,7 @@ After v3.9.1 only Windows 10 binary package (amd64) will be provided. But you ca
 
 **pip installation:**
 ```bash
-pip install wxpython pillow pytest-shutil
+pip install wxpython pillow pytest-shutil numpy
 ```
 **run:**
 ```python
