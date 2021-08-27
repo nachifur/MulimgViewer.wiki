@@ -141,7 +141,7 @@ Previous Ctrl+L
 
 Save: Ctrl+S
 
-Refresh: Ctrl+R
+Refresh: Ctrl+R (Or right mouse button)
 
 Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
 
