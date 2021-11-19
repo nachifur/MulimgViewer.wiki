@@ -310,10 +310,12 @@ Thanks for your comments! Leave your suggestions, ideas and feedback in the issu
 - [x] Add title for each image (@Faberman provides suggestions for improvement)
 
 ## 8. Acknowledgements
-* nothingeasy: improvement opinions-(input method, new addition: import and storage of path files)
-* JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom)
-* Faberman: Suggestions for improvement-(add titile for each image + magnified image  1:1 output) 
-* stefanklut: Suggestions for improvement-(Do not display the bounding box of the enlarged image)
+* Everyone in the QQ group;
+* nothingeasy: improvement opinions-(input method, new addition: import and storage of path files);
+* JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom);
+* Faberman: Suggestions for improvement-(add titile for each image + magnified image  1:1 output);
+* stefanklut: Suggestions for improvement-(Do not display the bounding box of the enlarged image);
+* FunkyKoki: Suggestions for improvement-(show half of the image + add enlarged image arrangement method).
 
 ## 9. Cite This Project
 If you use this project in your research please use the following BibTeX entry.
