@@ -62,7 +62,7 @@ How long does it take to browse a dataset - CelebA of 202,599 images? Display 10
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Parallel_select.jpg)
 
-In `Select` output mode images will be copied by default, and moved if `Move file` option is selected. Use `Select` output mode with `Parallel Auto` or `Parallel Manual` input modes and disabled `Parallel+Sequential` option.
+In `Select` output mode images will be copied by default, and moved if `MoveFile` option is selected. Use `Select` output mode with `Parallel Auto` or `Parallel Manual` input modes and disabled `Parallel+Sequential` option.
 
 ### Example 3: Parallel zoom
 
@@ -79,7 +79,16 @@ MulimgViewer makes it easy to view and compare paired images.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
 
-### Example 5: Browse images in a remote directory
+### Example 5: One-click generation of paper comparison chart
+Support to display the title and adjust the box position. When the box position is `middle bottom`, it is recommended to `🔍️Scale=-1,-1`; if you choose other positions mode, adjust `🔍️Scale` by yourself, for example: `🔍️Scale=1.5,1.5`. [See details] (#5.4.14)
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f17.jpg)
+
+Show the half of an image. when `NumPerimg=2`, combine two images into one image. When `Gap(x,y)=*,*,0,*,*`, the gap is eliminated.
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f18.jpg)
+
+### Example 6: Browse images in a remote directory
 After mounting a remote directory you can open that directory in MulimgViewer to view the images. 
 
 1. Ubuntu: In the example below we connected to server `stfp://10.8.0.4` using Ubuntu's file manager `nautilus`.
@@ -90,19 +99,19 @@ After mounting a remote directory you can open that directory in MulimgViewer to
 
 <img width="500" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f16.jpg"/>
 
-### Example 6: Click to rotate
+### Example 7: Click to rotate
 
 Click `Rotate ↷`, then click the left mouse button to rotate an image.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f10.gif)
 
-### Example 7: Batch image resizing
+### Example 8: Batch image resizing
 It is possible to batch resize images using the auto-save function. Step-by-step instructions:
 
 1. Input mode: `Sequential`. Choose the input directory;
 2. Choose the output directory;
-3. Check `Auto save all`;
-4. Set `Truth resolution` to a fixed size, for example `256,256`;
+3. Check `AutoSaveAll`;
+4. Set `TruthResolution` to a fixed size, for example `256,256`;
 5. Click `Save 💾️`.
 
 ## 5. Usage Instructions
@@ -112,7 +121,7 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Shortcut_bar.jpg)
 
 ## 5.2 Process Flow <a name="5.2"></a> 
-1. Fill in the layout parameters in the **Settings** panel: row (number of images in a row), num per img (number of sub-images that will be combined into a single image), col (number of images in a column).
+1. Fill in the layout parameters in the **Settings** panel: `Row` (number of images in a row), `NumPerImg` (number of sub-images that will be combined into a single image), `Col` (number of images in a column).
 2. File->Open, select **input mode**:
 
     2.1. Sequential: Multiple images in one folder.
@@ -155,17 +164,17 @@ Use the keyboard arrow keys (up, down, left, right) to move the image in the ima
 
 `Image File List` is a **custom mode**. You can import a list of images from TXT or CSV file. CSV supports multi-line and multi-column mode.
 
-For automatic image arrangement set `Num per img` to `-1`.
+For automatic image arrangement set `NumPerImg` to `-1`.
 
 <img width="250" height="150" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f1.jpg"/>
 
 ### 5.4.2 Output mode
 
-`Stitch`: Save the stitched image to the *stitch_images* directory.
+`stitch`: Save the stitched image to the *stitch_images* directory.
 
-`Select`: Save the currently displaying images to a different folder. By default the images will be copied to a new location, you can select `Move file` to move them instead.
+`select`: Save the currently displaying images to a different folder. By default the images will be copied to a new location, you can select `MoveFile` to move them instead.
 
-`Magnifer`: Save all the magnified areas separately.
+`magnifer`: Save all the magnified areas separately.
 
 Other modes are just the different combinations of the three modes listed above.
 
@@ -173,27 +182,27 @@ Other modes are just the different combinations of the three modes listed above.
 
 ### 5.4.3 Automatic image arrangement
 
-By default `Num per img = -1` and this is an **automatic layout mode**. `Num per img` means that several images are combined into a single image.
+By default `NumPerImg = -1` and this is an **automatic layout mode**. `NumPerImg` means that several images are combined into a single image.
 
-### 5.4.4 Disable automatic image arrangement
+If `NumPerImg  = 1` or `>1`, then the image layout is in **manual mode**. In this mode `Row` and `Col` numbers can be adjusted.
 
-If `Num per img = 1` or `>1`, then the image layout is in **manual mode**. In this mode `row` and `col` numbers can be adjusted.
+### 5.4.4. Sequential browsing in a parallel mode
 
-### 5.4.5. Sequential browsing in a parallel mode
+By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `NumPerImg`. 
 
-By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `Num per img`. 
+For example: `Row=5`, `NumPerImg=4`, `Col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
 
-For example: `row=5`, `Num per img=4`, `col=1` means that MulimgViewer will show 4 images from 5 parallel directories at once, 20 images in total. Check `Vertical` to change the image layout direction.
-
-Modify `row` and `col` to control the two-dimensional arrangement of parallel folders.
+Modify `Row` and `Col` to control the two-dimensional arrangement of parallel folders.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Parallel_Sequential.jpg)
 
-### 5.4.6 Auto save
+**Parallel->Sequential:** Generate a image list containing all pictures in multiple folders, and then display them in serial. 
 
-Select `Auto save all`, then click `Save 💾️`.
+### 5.4.5 Auto save
 
-### 5.4.7 Image size normalization
+Select `AutoSaveAll`, then click `Save 💾️`.
+
+### 5.4.6 Image size normalization
 
 `Fill`: Image size is the largest image in a group, filling mode (keep the original pixel resolution).
 
@@ -203,30 +212,30 @@ Select `Auto save all`, then click `Save 💾️`.
 
 <img width="250" height="150" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f3.jpg"/>
 
-### 5.4.8 Gap between images
+### 5.4.7 Gap between images
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f12.jpg)
 
-### 5.4.9 Color fill
+### 5.4.8 Color fill
 
 You can use custom background and foreground colors and transparency.
 
-### 5.4.10 Parallel Manual mode supports file list import and export
+### 5.4.9 Parallel Manual mode supports file list import and export
 
 <img width="250" height="200" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f4.jpg"/>
 
-### 5.4.11 Independent display and output sizes
+### 5.4.10 Independent display and output sizes
 
 This feature provides independent view and output scales.
 
 **Application scenario**:
-1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Show scale` to shrink the images.
-2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Output scale`.
+1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Scale:Show` to shrink the images.
+2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Scale:Out`.
 
-### 5.4.12 Parallel zoom <a name="5.4.12"></a> 
+### 5.4.11 Parallel zoom <a name="5.4.12"></a> 
 **Process Flow**:
 
-1. Click `Zoom`;
+1. Click `Zoom 🔍️`;
 
 <img width="50" height="50" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f5.jpg"/>
 
@@ -236,42 +245,63 @@ This feature provides independent view and output scales.
 
 **Tips**:
 
-1. `🔍️Keep size` — keep the image and the magnified area aspect ratios the same.
+1. `🔍️KeepSize` — keep the image and the magnified area aspect ratios the same.
 2. `🔍️Scale` by default is set to `-1,1`, which means the scaling factor will be chosen automatically.
 3. Select `Vertical`, then press `Crtl+R` to place the magnified area on the right side of the original image.
 4. Use `🔍️Scale` to change the magnification factor, but keep in mind that the maximum size will not exceed the original image size. For example, `3,3` means enlargement by a scale factor of 3.
-5. Set `Draw line width` to 0 to hide the selection border.
-6. `Draw line width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Show scale` is set to `0.1,0.1` and `Output scale` is set to `1,1`, then it will probably be much thinner in the output image.
+5. Set `Box:Width` to 0 to hide the selection border.
+6. `Box:Width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Scale:show` is set to `0.1,0.1` and `Scale:Out` is set to `1,1`, then it will probably be much thinner in the output image.
+7. After clicking `Zoom 🔍️`, select the image by clicking the image with the left mouse button, and then use `ctrl` + mouse wheel to zoom the image globally.
+8. The scroll wheel zoom function is controlled by a zoom factor. Every time you manually fill in `Scale:Show` and press Enter, the zoom factor is cleared to zero.
 
 **Adjust the position of the selection:**
-1. Check `Select box`;
+1. Check `SelectBox`;
 2. Position the mouse pointer inside the selection border and click the left mouse button to select it;
 3. Use the keyboard arrow keys to adjust the position of the selection;
-4. Uncheck `Select box`.
+4. Uncheck `SelectBox`.
 
-Note: After selecting `Select box` option you cannot make a new selection by pressing the left mouse button, but you can still duplicate an exsisting selection by pressing the right mouse button.
+Note: After selecting `SelectBox` option you cannot make a new selection by pressing the left mouse button, but you can still duplicate an exsisting selection by pressing the right mouse button.
 
-**Clear a selection:**
+**Clear a box:**
 
 Method 1:
-1. Check `Select box`, click the left mouse button on a selection, press `Del` to clear the chosen selection;
-2. Unheck `Select box`, press `Del` to clear all selections.
+1. Check `SelectBox`, click the left mouse button on a selection, press `Del` to clear the chosen selection;
+2. Unheck `SelectBox`, press `Del` to clear all selections.
 
 Method 2: 
-1. Uncheck `Select box`;
+1. Uncheck `SelectBox`;
 2. Double-click the left mouse button on the image;
 3. Press `Ctrl+R` to clear all the selections and refresh the view.
 
-### 5.4.13 Automatic window size adjustment
-Enable `Auto layout` for automatic window resizing.
+**Do not show box/img**:
 
-### 5.4.14 Browse images, precise positioning
+1. Uncheck `Box:InBox`, remove the box on the original picture
+2. Uncheck `Box:In🔍️`, remove the box on the enlarged picture
+3. Uncheck `ShowImg`, the original picture will not be displayed
+4. Uncheck `Show🔍️`, the enlarged picture will not be displayed
+
+### 5.4.12 Automatic window size adjustment
+Enable `AutoWinSize` for automatic window resizing.
+
+### 5.4.13 Browse images, precise positioning
 Move the slider for coarse positioning.
 1. `Help`->`Index Table`;
 2. Find the serial number of the image;
 3. Enter the serial number and press Enter.
 
 <img width="100" height="50" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg"/>
+
+### 5.4.14 Title <a name="5.4.14"></a>
+**title**
+
+1. After closing `Title:Auto`, you can customize the display title
+2. In the `Sequential` input mode, the file name is `01_DSC.jpg`, and the `Prefix` and `Suffix` are not selected, the file is displayed as `DSC`. Use numbers to sort image files.
+
+**Font**
+
+1. It is recommended to use the installation version `_Setup.exe`
+2. Copy the font `1_Calibri-Light.ttf` to the installation directory `C:\Program Files (x86)\MulimgViewer\font\using`
+3. The smaller the number in `1_Calibri-Light.ttf`, the higher the font order in the GUI
 
 ## 6. Important information and useful tips
 
@@ -291,9 +321,9 @@ Move the slider for coarse positioning.
 > `sudo apt install thunar`
 
 ### 6.2 Multi-image stitching, high resolution images, window size issues
-1. Disable `Auto layout` and maximize the window.
-2. Adjust `Show scale` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
-3. Set `Truth resolution` to resize all the images to the same size for your viewing convenience.
+1. Disable `AutoWinSize` and maximize the window.
+2. Adjust `Scale:Show` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
+3. Set `TruthResolution` to resize all the images to the same size for your viewing convenience.
 
 ## 7. Future enhancements
 Thanks for your comments! Leave your suggestions, ideas and feedback in the issues, and I will try to implement the most useful ones! If you want to cooperate with me in development, please contact me!
