@@ -47,6 +47,8 @@ python3 MulimgViewer.py
 ## 3. Windows 10
 Execute the provided binary file directly. Or download the source code and run `MulimgViewer.py`. 
 
+After v3.9.3, Windows 10 provides installation version `_Setup.exe` and portable version `_Portable.exe` (installation version `_Setup.exe` starts faster).
+
 ## 4. Application Scenarios
 
 ### Example 1: Parallel image browsing
