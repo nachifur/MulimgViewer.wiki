@@ -200,6 +200,8 @@ Modify `Row` and `Col` to control the two-dimensional arrangement of parallel fo
 
 **Parallel->Sequential:** Generate a image list containing all pictures in multiple folders, and then display them in serial. 
 
+In Parallel+Sequential mode, the file name under each subfolder needs to be the same, but in Parallel->Sequential mode, it is not required.
+
 ### 5.4.5 Auto save
 
 Select `AutoSaveAll`, then click `Save 💾️`.
