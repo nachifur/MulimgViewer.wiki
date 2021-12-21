@@ -28,7 +28,7 @@ Features:
 
 **Download link**: [Windows 10 binary package (amd64)](https://github.com/nachifur/MulimgViewer/releases)
 
-**Test images pack download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
+[**Quick start**](#5.2)
 
 Your star is my biggest support in developing and improving this project!
 
@@ -123,19 +123,26 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Shortcut_bar.jpg)
 
 ## 5.2 Process Flow <a name="5.2"></a> 
+**Test images pack download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
+
+![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Quick_start.jpg)
+
 1. Fill in the layout parameters in the **Settings** panel: `Row` (number of images in a row), `NumPerImg` (number of sub-images that will be combined into a single image), `Col` (number of images in a column).
 2. File->Open, select **input mode**:
 
-    2.1. Sequential: Multiple images in one folder.
+    2.1. Sequential: Multiple images in one folder. (`test_input/01`)
 
-    2.2. Parallel Auto: One folder with several subfolders, each subfolder contains multiple images.
+    2.2. Parallel Auto: One folder with several subfolders, each subfolder contains multiple images.  (`test_input/`)
 
-    2.3. Parallel Manual: Manually select multiple folders.
+    2.3. Parallel Manual: Manually select multiple folders. (`test_input//01`+`test_input//02`)
     
-    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV).
+    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV). ([Sample file](https://github.com/nachifur/MulimgViewer/tree/master/test_input_from_file))
 
-3. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
-4. File->Output path, **Select the output path**.
+3. Open the folder and import the path.
+4. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
+5. `Input/OutPut`->OutputMode, select the output mode
+6. `File->Select output path`, **Select the output path**.
+7. Save 💾️
 
 ## 5.3 Keyboard shortcuts
 Input path:
