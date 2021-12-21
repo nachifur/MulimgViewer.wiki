@@ -32,7 +32,7 @@ Features:
 
 Your star is my biggest support in developing and improving this project!
 
-## 2. Python source code usage
+## 2. Python source code usage (windows\linux\ios)
 After v3.9.1 only Windows 10 binary package (amd64) will be provided. But you can still use the source code to run the tool on other platforms. It is recommended to use Python 3.6 or newer.
 
 **pip installation:** (If there is an error in the installation process, you can use conda.)
