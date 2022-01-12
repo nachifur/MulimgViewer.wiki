@@ -82,7 +82,7 @@ MulimgViewer makes it easy to view and compare paired images.
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f8.jpg)
 
 ### Example 5: One-click generation of paper comparison chart
-Support to display the title and adjust the box position. When the box position is `middle bottom`, it is recommended to `🔍️Scale=-1,-1`; if you choose other positions mode, adjust `🔍️Scale` by yourself, for example: `🔍️Scale=1.5,1.5`. [See details] (#5.4.14)
+Support to display the title and adjust the box position. When the box position is `middle bottom`, it is recommended to `🔍️Scale=-1,-1`; if you choose other positions mode, adjust `🔍️Scale` by yourself, for example: `🔍️Scale=1.5,1.5`. [See details](#5.4.14)
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f17.jpg)
 
