@@ -145,23 +145,25 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 7. Save 💾️
 
 ## 5.3 Keyboard shortcuts
-Input path:
+1. Input path:
 * Sequential: Ctrl+E
 * Parallel Auto: Ctrl+A
 * Parallel Manual: Ctrl+M
 * Image File List: Ctrl+F
 
-Output path: Ctrl+O
+2. Output path: Ctrl+O
 
-Next: Ctrl+N
+3. Next: Ctrl+N
 
-Previous Ctrl+L
+4. Previous Ctrl+L
 
-Save: Ctrl+S
+5. Save: Ctrl+S
 
-Refresh: Ctrl+R (Or right mouse button)
+6. Refresh: Ctrl+R (Or right mouse button)
 
-Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
+7. Hide toolbar: Ctrl+H
+
+8. Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
 
 ## 5.4 Functionality description
 
@@ -260,10 +262,11 @@ This feature provides independent view and output scales.
 2. `🔍️Scale` by default is set to `-1,1`, which means the scaling factor will be chosen automatically.
 3. Select `Vertical`, then press `Crtl+R` to place the magnified area on the right side of the original image.
 4. Use `🔍️Scale` to change the magnification factor, but keep in mind that the maximum size will not exceed the original image size. For example, `3,3` means enlargement by a scale factor of 3.
-5. Set `Box:Width` to 0 to hide the selection border.
-6. `Box:Width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Scale:show` is set to `0.1,0.1` and `Scale:Out` is set to `1,1`, then it will probably be much thinner in the output image.
-7. After clicking `Zoom 🔍️`, select the image by clicking the image with the left mouse button, and then use `ctrl` + mouse wheel to zoom the image globally.
-8. The scroll wheel zoom function is controlled by a zoom factor. Every time you manually fill in `Scale:Show` and press Enter, the zoom factor is cleared to zero.
+5. `Box:Width` is set to `2,3`. The line width in the original image is 2, and the line width in the magnified image is 3.
+6. Set `Box:Width` to `0,0` to hide the selection border.
+7. `Box:Width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Scale:show` is set to `0.1,0.1` and `Scale:Out` is set to `1,1`, then it will probably be much thinner in the output image.
+8. After clicking `Zoom 🔍️`, select the image by clicking the image with the left mouse button, and then use `ctrl` + mouse wheel to zoom the image globally.
+9. The scroll wheel zoom function is controlled by a zoom factor. Every time you manually fill in `Scale:Show` and press Enter, the zoom factor is cleared to zero.
 
 **Adjust the position of the selection:**
 1. Check `SelectBox`;
@@ -283,6 +286,12 @@ Method 2:
 1. Uncheck `SelectBox`;
 2. Double-click the left mouse button on the image;
 3. Press `Ctrl+R` to clear all the selections and refresh the view.
+
+**Manually change the color of the zoom box**.
+
+1. Check `Box:SelectBox`.
+2. On the original image, select a box with left click
+3. Left click `Color/transparency:Draw` and select the color
 
 **Do not show box/img**:
 
