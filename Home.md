@@ -266,7 +266,7 @@ This feature provides independent view and output scales.
 6. Set `Box:Width` to `0,0` to hide the selection border.
 7. `Box:Width` is set in pixels and remains the same in all zoom levels. If the selection border width is suitable when `Scale:show` is set to `0.1,0.1` and `Scale:Out` is set to `1,1`, then it will probably be much thinner in the output image.
 8. After clicking `Zoom 🔍️`, select the image by clicking the image with the left mouse button, and then use `ctrl` + mouse wheel to zoom the image globally.
-9. The scroll wheel zoom function is controlled by a zoom factor. Every time you manually fill in `Scale:Show` and press Enter, the zoom factor is cleared to zero.
+9. The scroll wheel zoom function is controlled by a zoom factor. Every time you manually set `Scale:Show` to `1,1`, the zoom factor is cleared to zero.
 
 **Adjust the position of the selection:**
 1. Check `SelectBox`;
