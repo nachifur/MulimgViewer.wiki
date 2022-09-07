@@ -312,7 +312,7 @@ Move the slider for coarse positioning.
 <img width="100" height="50" src="https://github.com/nachifur/MulimgViewer/blob/master/img/f13.jpg"/>
 
 ### 5.4.14 Title <a name="5.4.14"></a>
-**title**
+**Title**
 
 1. After closing `Title:Auto`, you can customize the display title
 2. In the `Sequential` input mode, the file name is `01_DSC.jpg`, and the `Prefix` and `Suffix` are not selected, the file is displayed as `DSC`. Use numbers to sort image files.
