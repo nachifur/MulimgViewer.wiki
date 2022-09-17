@@ -125,6 +125,8 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 ## 5.2 Process Flow <a name="5.2"></a> 
 **Test images pack download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
 
+**Note: This software does not support automatic refresh, after modifying the layout parameters, you need to refresh manually (`Ctrl+R`).**
+
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Quick_start.jpg)
 
 1. Fill in the layout parameters in the **Settings** panel: `Row` (number of images in a row), `NumPerImg` (number of sub-images that will be combined into a single image), `Col` (number of images in a column).
