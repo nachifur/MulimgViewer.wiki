@@ -86,7 +86,7 @@ Support to display the title and adjust the box position. When the box position 
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f17.jpg)
 
-Show the half of an image. when `NumPerimg=2`, combine two images into one image. When `Gap(x,y)=*,*,0,*,*`, the gap is eliminated.
+Show the half of an image. Check `OneImg`. When `NumPerimg=2`, combine two images into one image. When `Gap(x,y)=*,*,0,*,*`, the gap is eliminated.
 
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/f18.jpg)
 
