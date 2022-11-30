@@ -123,7 +123,7 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 ![image](https://github.com/nachifur/MulimgViewer/blob/master/img/Shortcut_bar.jpg)
 
 ## 5.2 Process Flow <a name="5.2"></a> 
-**Test images pack download link**: https://github.com/nachifur/MulimgViewer/blob/master/img/test_img.zip
+**Test images pack download link**: https://raw.githubusercontent.com/nachifur/MulimgViewer/master/img/test_img.zip
 
 **Note: This software does not support automatic refresh, after modifying the layout parameters, you need to refresh manually (`Ctrl+R`).**
 
@@ -138,7 +138,7 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 
     2.3. Parallel Manual: Manually select multiple folders. (`test_input//01`+`test_input//02`)
     
-    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV). ([Sample file](https://github.com/nachifur/MulimgViewer/tree/master/test_input_from_file))
+    2.4. Image File List: Import images according to a given list of filenames (TXT, CSV). ([Sample file](https://github.com/nachifur/MulimgViewer/tree/master/demo_input_from_file))
 
 3. Open the folder and import the path.
 4. After loading the images you can use the **Next** and **Previous** buttons to switch between them.
