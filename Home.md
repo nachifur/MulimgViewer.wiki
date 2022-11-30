@@ -347,7 +347,7 @@ Move the slider for coarse positioning.
 2. Adjust `Scale:Show` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
 3. Set `TruthResolution` to resize all the images to the same size for your viewing convenience.
 
-## 7. Future enhancements
+## 7. Future enhancements <a name="7.0"></a> 
 Thanks for your comments! Leave your suggestions, ideas and feedback in the issues, and I will try to implement the most useful ones! If you want to cooperate with me in development, please contact me!
 - [x] Add precise positioning (currently there is a slider)
 - [x] Add image index view to facilitate precise positioning
@@ -361,7 +361,7 @@ Thanks for your comments! Leave your suggestions, ideas and feedback in the issu
 - [x] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
 - [x] Add title for each image (@Faberman provides suggestions for improvement)
 
-## 8. Acknowledgements
+## 8. Acknowledgements <a name="8.0"></a> 
 * Everyone in the QQ group;
 * nothingeasy: improvement opinions-(input method, new addition: import and storage of path files);
 * JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom);
