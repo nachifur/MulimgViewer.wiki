@@ -273,7 +273,7 @@ This feature provides independent view and output scales.
 **Adjust the position of the selection:**
 1. Check `SelectBox`;
 2. Position the mouse pointer inside the selection border and click the left mouse button to select it;
-3. Use the keyboard arrow keys to adjust the position of the selection;
+3. Use the keyboard arrow keys to adjust the position of the selection; PS: press `shift` to change the speed or use the right mouse button to quickly move the position of box.
 4. Uncheck `SelectBox`.
 
 Note: After selecting `SelectBox` option you cannot make a new selection by pressing the left mouse button, but you can still duplicate an exsisting selection by pressing the right mouse button.
