@@ -1,11 +1,8 @@
-
-# Usage Instructions
-
-## Shortcut bar 
+# Shortcut bar 
 
 ![Shortcut_bar](https://user-images.githubusercontent.com/32936898/224470802-9336ba25-2cc6-49f5-9468-058281b02ff4.jpg)
 
-## Process Flow <a name="5.2"></a> 
+# Process Flow <a name="5.2"></a> 
 **Test images pack download link**: https://raw.githubusercontent.com/nachifur/MulimgViewer/master/img/test_img.zip
 
 **Note: This software does not support automatic refresh, after modifying the layout parameters, you need to refresh manually (`Ctrl+R`).**
@@ -29,7 +26,7 @@
 6. `File->Select output path`, **Select the output path**.
 7. Save 💾️
 
-## Keyboard shortcuts
+# Keyboard shortcuts
 1. Input path:
 * Sequential: Ctrl+E
 * Parallel Auto: Ctrl+A
@@ -50,9 +47,9 @@
 
 8. Use the keyboard arrow keys (up, down, left, right) to move the image in the image panel.
 
-## Functionality description
+# Functionality description
 
-### 1. Input mode
+## 1. Input mode
 
 `Sequential` is a **serial browsing** mode. It is used to display and stitch multiple images with different filenames contained in a single folder.
 
@@ -64,7 +61,7 @@ For automatic image arrangement set `NumPerImg` to `-1`.
 
 <img width="250" height="150" src="https://user-images.githubusercontent.com/32936898/224470713-cf8d136d-f36c-4b57-8e0e-cc3545bd6650.jpg"/>
 
-### 2. Output mode
+## 2. Output mode
 
 `stitch`: Save the stitched image to the *stitch_images* directory.
 
@@ -76,13 +73,13 @@ Other modes are just the different combinations of the three modes listed above.
 
 <img width="250" height="200" src="https://user-images.githubusercontent.com/32936898/224470715-7e22c443-210c-4e6f-9e77-dd10bd573f24.jpg"/>
 
-### 3. Automatic image arrangement
+## 3. Automatic image arrangement
 
 By default `NumPerImg = -1` and this is an **automatic layout mode**. `NumPerImg` means that several images are combined into a single image.
 
 If `NumPerImg  = 1` or `>1`, then the image layout is in **manual mode**. In this mode `Row` and `Col` numbers can be adjusted.
 
-### 4. Sequential browsing in a parallel mode
+## 4. Sequential browsing in a parallel mode
 
 By selecting `Parallel+Sequential` option, you can simultaneously view the first n images in folders 1-12, n can be set by `NumPerImg`. 
 
@@ -96,11 +93,11 @@ Modify `Row` and `Col` to control the two-dimensional arrangement of parallel fo
 
 In Parallel+Sequential mode, the file name under each subfolder needs to be the same, but in Parallel->Sequential mode, it is not required.
 
-### 5. Auto save
+## 5. Auto save
 
 Select `AutoSaveAll`, then click `Save 💾️`.
 
-### 6. Image size normalization
+## 6. Image size normalization
 
 `Fill`: Image size is the largest image in a group, filling mode (keep the original pixel resolution).
 
@@ -110,19 +107,19 @@ Select `AutoSaveAll`, then click `Save 💾️`.
 
 <img width="250" height="150" src="https://user-images.githubusercontent.com/32936898/224470716-6bd324c8-5aea-4019-812e-99b8d920be88.jpg"/>
 
-### 7. Gap between images
+## 7. Gap between images
 
 ![f12](https://user-images.githubusercontent.com/32936898/224470762-099c5217-8e8a-4f08-8257-e9b9f8d0a70c.jpg)
 
-### 8. Color fill
+## 8. Color fill
 
 You can use custom background and foreground colors and transparency.
 
-### 9. Parallel Manual mode supports file list import and export
+## 9. Parallel Manual mode supports file list import and export
 
 <img width="250" height="200" src="https://user-images.githubusercontent.com/32936898/224470718-ded4393f-1910-49eb-9431-cc78a32f88ef.jpg"/>
 
-### 10. Independent display and output sizes
+## 10. Independent display and output sizes
 
 This feature provides independent view and output scales.
 
@@ -130,7 +127,7 @@ This feature provides independent view and output scales.
 1. When you need to display a lot of images at the same time and the screen can’t fit them all, just set `Scale:Show` to shrink the images.
 2. Stitched images at 100% scale can be very large, but you can control the dimensions of the individual images by setting `Scale:Out`.
 
-### 11. Parallel zoom <a name="5.4.12"></a> 
+## 11. Parallel zoom <a name="5.4.12"></a> 
 **Process Flow**:
 
 1. Click `Zoom 🔍️`;
@@ -185,10 +182,10 @@ Method 2:
 3. Uncheck `ShowImg`, the original picture will not be displayed
 4. Uncheck `Show🔍️`, the enlarged picture will not be displayed
 
-### 12. Automatic window size adjustment
+## 12. Automatic window size adjustment
 Enable `AutoWinSize` for automatic window resizing.
 
-### 13. Browse images, precise positioning
+## 13. Browse images, precise positioning
 Move the slider for coarse positioning.
 1. `Help`->`Index Table`;
 2. Find the serial number of the image;
@@ -196,7 +193,7 @@ Move the slider for coarse positioning.
 
 <img width="100" height="50" src="https://user-images.githubusercontent.com/32936898/224470766-74505f1c-ed5c-4b37-913e-87a682f965b2.jpg"/>
 
-### 14. Title <a name="5.4.14"></a>
+## 14. Title <a name="5.4.14"></a>
 **Title**
 
 1. After closing `Title:Auto`, you can customize the display title
@@ -208,9 +205,9 @@ Move the slider for coarse positioning.
 2. Copy the font `1_Calibri-Light.ttf` to the installation directory `C:\Program Files (x86)\MulimgViewer\font\using`
 3. The smaller the number in `1_Calibri-Light.ttf`, the higher the font order in the GUI
 
-## Important information and useful tips
+# Important information and useful tips
 
-### 1 Parallel mode
+## 1 Parallel mode
 
 1. Make sure that image filenames in all folders/subfolders are the same when using the multi-image modes (Parallel Manual and Parallel Auto).
 2. Subfolder naming is also important. If the names are 0,1,2...10,11, then you should change them to 00,01,02...10,11. Otherwise MulimgViewer will sort them as 0,1,10,11,2...
@@ -226,7 +223,7 @@ Move the slider for coarse positioning.
 > `sudo apt install thunar`
 > 3. [Regular Expression: perl-rename](https://unix.stackexchange.com/questions/730894/what-are-the-different-versions-of-the-rename-command-how-do-i-use-the-perl-ver)
 
-### 2 Multi-image stitching, high resolution images, window size issues
+## 2 Multi-image stitching, high resolution images, window size issues
 1. Disable `AutoWinSize` and maximize the window.
 2. Adjust `Scale:Show` as needed. For example, `0.2,0.2` to shrink, `2,2` to enlarge images.
 3. Set `TruthResolution` to resize all the images to the same size for your viewing convenience.
