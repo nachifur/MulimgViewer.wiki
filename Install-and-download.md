@@ -7,7 +7,7 @@ pip install wxpython pillow pytest-shutil numpy requests piexif
 ```
 **run:**
 ```python
-python3 MulimgViewer.py
+python MulimgViewer.py
 ```
 
 ## Windows 10
