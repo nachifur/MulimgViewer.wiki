@@ -18,12 +18,9 @@
 ## Introduction
 [MulimgViewer](https://github.com/nachifur/MulimgViewer) is an image viewer, which is capable of displaying multiple images in one window. It is very useful for image comparison, selection and stitching.
 
-Features:
+Features: ([more](https://github.com/nachifur/MulimgViewer/wiki#application-scenarios))
 * Loading images from multiple folders and displaying them side by side
 * Simultaneous magnification of multiple selected areas
-* Image rotation
-* Remote directory support
-* Bulk image resizing
 
 ![f6](https://user-images.githubusercontent.com/32936898/224470721-c49f0269-70ad-419d-bbd0-f2a8eaa7a453.gif)
 
@@ -32,7 +29,7 @@ Your star is my biggest support in developing and improving this project!
 ## Application Scenarios
 
 ### Example 1: Parallel image browsing
-How long does it take to browse a dataset - CelebA of 202,599 images? Display 1000 images at once using MulimgViewer — you will be all set in 200 clicks! [See details.](#5.2)
+How long does it take to browse a dataset - CelebA of 202,599 images? Display 1000 images at once using MulimgViewer — you will be all set in 200 clicks! 
 
 ![f15](https://user-images.githubusercontent.com/32936898/224470768-96eb5aee-8ca0-4903-ab80-d624b7aee691.jpg)
 
@@ -52,17 +49,17 @@ MulimgViewer **supports automatic image stitching, saving and magnification in p
 
 ![f7](https://user-images.githubusercontent.com/32936898/224470740-375f42ee-a9d3-4902-b9d4-9945bc84044c.jpg)
 
-You can select any part of the image to magnify that area. Click `Zoom 🔍`, then click the left mouse button and draw a rectangle. Also you can duplicate the selection (click the right mouse button) and view all magnified areas simultaneously. [See details.](#5.4.12)
+You can select any part of the image to magnify that area. Click `Zoom 🔍`, then click the left mouse button and draw a rectangle. Also you can duplicate the selection (click the right mouse button) and view all magnified areas simultaneously. [See details](https://github.com/nachifur/MulimgViewer/wiki/Usage-Instructions#11-parallel-zoom-).
 
 ![f11](https://user-images.githubusercontent.com/32936898/224470749-46b0507d-b1c8-4418-9429-6874579ffdca.gif)
 
 ### Example 4: Dataset browsing, paired images
-MulimgViewer makes it easy to view and compare paired images.
+MulimgViewer makes it easy to view and compare paired images. [See details](https://github.com/nachifur/MulimgViewer/wiki/Usage-Instructions#4-sequential-browsing-in-a-parallel-mode).
 
 ![f8](https://user-images.githubusercontent.com/32936898/224470741-b6466206-6397-4383-a56c-92c601128170.jpg)
 
 ### Example 5: One-click generation of paper comparison chart
-Support to display the title and adjust the box position. When the box position is `middle bottom`, it is recommended to `🔍️Scale=-1,-1`; if you choose other positions mode, adjust `🔍️Scale` by yourself, for example: `🔍️Scale=1.5,1.5`. [See details](#5.4.14)
+Support to display the title and adjust the box position. When the box position is `middle bottom`, it is recommended to `🔍️Scale=-1,-1`; if you choose other positions mode, adjust `🔍️Scale` by yourself, for example: `🔍️Scale=1.5,1.5`. [See details](https://github.com/nachifur/MulimgViewer/wiki/Usage-Instructions#14-title-)
 
 ![f17](https://user-images.githubusercontent.com/32936898/224470773-0917564d-e74c-4f3e-9434-f3cb7d7687de.jpg)
 
