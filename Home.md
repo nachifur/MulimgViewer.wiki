@@ -15,6 +15,12 @@
 </p>
 
 # MulimgViewer
+Doc: [**English readme**](https://github.com/nachifur/MulimgViewer/wiki) | [**Chinese readme**](https://mulimgviewer.readthedocs.io)
+
+Mirror: [**gitee Mirror (China)**](https://gitee.com/nachifur/MulimgViewer) | [**OpenCas Mirror**](https://github.com/opencas/MulimgViewer)
+
+Link: [**Quick Start**](https://github.com/nachifur/MulimgViewer/wiki/Usage-Instructions#process-flow-) | [**Install and Download**](https://github.com/nachifur/MulimgViewer/wiki/Install-and-download)
+
 ## Introduction
 [MulimgViewer](https://github.com/nachifur/MulimgViewer) is an image viewer, which is capable of displaying multiple images in one window. It is very useful for image comparison, selection and stitching.
 
