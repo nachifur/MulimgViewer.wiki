@@ -15,7 +15,7 @@
 </p>
 
 # MulimgViewer
-## 1. Introduction
+## Introduction
 [MulimgViewer](https://github.com/nachifur/MulimgViewer) is an image viewer, which is capable of displaying multiple images in one window. It is very useful for image comparison, selection and stitching.
 
 Features:
@@ -27,30 +27,9 @@ Features:
 
 ![f6](https://user-images.githubusercontent.com/32936898/224470721-c49f0269-70ad-419d-bbd0-f2a8eaa7a453.gif)
 
-**Download link**: [Windows 10 binary package (amd64)](https://github.com/nachifur/MulimgViewer/releases)
-
-[**Quick start**](#5.2)
-
 Your star is my biggest support in developing and improving this project!
 
-## 2. Python source code usage (windows\linux\ios)
-After v3.9.1 only Windows 10 binary package (amd64) will be provided. But you can still use the source code to run the tool on other platforms. It is recommended to use Python 3.6 or newer.
-
-**pip installation:** (If there is an error in the installation process, you can use conda.)
-```bash
-pip install wxpython pillow pytest-shutil numpy requests piexif
-```
-**run:**
-```python
-python3 MulimgViewer.py
-```
-
-## 3. Windows 10
-Execute the provided binary file directly. Or download the source code and run `MulimgViewer.py`. 
-
-After v3.9.3, Windows 10 provides installation version `_Setup.exe` and portable version `_Portable.exe` (installation version `_Setup.exe` starts faster).
-
-## 4. Application Scenarios
+## Application Scenarios
 
 ### Example 1: Parallel image browsing
 How long does it take to browse a dataset - CelebA of 202,599 images? Display 1000 images at once using MulimgViewer — you will be all set in 200 clicks! [See details.](#5.2)
@@ -116,3 +95,24 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 3. Check `AutoSaveAll`;
 4. Set `TruthResolution` to a fixed size, for example `256,256`;
 5. Click `Save 💾️`.
+
+## Cite This Project
+If you use this project in your research please use the following BibTeX entry.
+```
+@software{MulimgViewer,
+  author  = {Liu, Jiawei},
+  license = {GPL-3},
+  title   = {{MulimgViewer: A multi-image viewer for image comparison and image stitching}},
+  url     = {https://github.com/nachifur/MulimgViewer}
+}
+```
+
+## Terms of use
+**License**
+
+GPL-3.0 License：https://www.gnu.org/licenses/gpl-3.0.en.html
+
+**Additiona terms of use**
+
+- Personal use is allowed. 
+- Contact liujiawei18@mails.ucas.ac.cn for commercial use.
