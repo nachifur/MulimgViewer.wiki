@@ -11,5 +11,7 @@
 ## MISC
 
 [Acknowledgements](https://github.com/nachifur/MulimgViewer/wiki/MISC#acknowledgements-)
+
 [Future enhancements](https://github.com/nachifur/MulimgViewer/wiki/MISC#future-enhancements)
+
 [Ongoing Projects](https://github.com/nachifur/MulimgViewer/projects?type=classic)
