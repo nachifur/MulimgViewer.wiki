@@ -15,7 +15,7 @@
 </p>
 
 # MulimgViewer
-Doc: [**English readme**](https://github.com/nachifur/MulimgViewer/wiki) | [**Chinese readme**](https://mulimgviewer.readthedocs.io)
+Doc: [**English readme**](https://mulimgviewer.readthedocs.io/en/latest/) | [**Chinese readme**](https://mulimgviewer.readthedocs.io)
 
 Mirror: [**gitee Mirror (China)**](https://gitee.com/nachifur/MulimgViewer) | [**OpenCas Mirror**](https://github.com/opencas/MulimgViewer)
 
