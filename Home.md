@@ -114,4 +114,4 @@ If you use this project in your research please use the following BibTeX entry.
 
 The public release is available under [GPLv3](https://github.com/nachifur/MulimgViewer/blob/master/LICENSE). Commercial use and distribution are allowed under its terms.
 
-For a separate license covering eligible components, see [commercial licensing](https://github.com/nachifur/MulimgViewer/blob/master/COMMERCIAL.md) or email the MulimgViewer Project Initiator (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).
+For a separate license covering eligible components, see [commercial licensing](https://github.com/nachifur/MulimgViewer/blob/master/COMMERCIAL.md) or email the MulimgViewer Project Founder (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).

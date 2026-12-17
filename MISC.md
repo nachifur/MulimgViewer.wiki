@@ -15,7 +15,7 @@
   * Supports `pip install MulimgViewer`
 
 # Future enhancements
-Please share suggestions and feedback in [GitHub Issues](https://github.com/nachifur/MulimgViewer/issues). To contribute, read the [contributor guide](https://github.com/nachifur/MulimgViewer/blob/master/CONTRIBUTING.md) or contact the MulimgViewer Project Initiator (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).
+Please share suggestions and feedback in [GitHub Issues](https://github.com/nachifur/MulimgViewer/issues). To contribute, read the [contributor guide](https://github.com/nachifur/MulimgViewer/blob/master/CONTRIBUTING.md) or contact the MulimgViewer Project Founder (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).
 - [x] Add precise positioning (currently there is a slider)
 - [x] Add image index view to facilitate precise positioning
 - [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
