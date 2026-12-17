@@ -15,7 +15,7 @@
 </p>
 
 # MulimgViewer
-Doc: [**English readme**](https://mulimgviewer.readthedocs.io/en/latest/) | [**Chinese readme**](https://mulimgviewer.readthedocs.io)
+Documentation · [English](https://mulimgviewer.readthedocs.io/zh-cn/latest/i18n/en/) · [简体中文](https://mulimgviewer.readthedocs.io/zh-cn/latest/)
 
 Mirror: [**gitee Mirror (China)**](https://gitee.com/nachifur/MulimgViewer) | [**OpenCas Mirror**](https://github.com/opencas/MulimgViewer)
 
@@ -103,19 +103,15 @@ It is possible to batch resize images using the auto-save function. Step-by-step
 If you use this project in your research please use the following BibTeX entry.
 ```
 @software{MulimgViewer,
-  author  = {Liu, Jiawei},
+  author  = {{nachifur}},
   license = {GPL-3},
   title   = {{MulimgViewer: A multi-image viewer for image comparison and image stitching}},
   url     = {https://github.com/nachifur/MulimgViewer}
 }
 ```
 
-## Terms of use
-**License**
+## Licensing
 
-GPL-3.0 License：https://www.gnu.org/licenses/gpl-3.0.en.html
+The public release is available under [GPLv3](https://github.com/nachifur/MulimgViewer/blob/master/LICENSE). Commercial use and distribution are allowed under its terms.
 
-**Additiona terms of use**
-
-- Personal use is allowed. 
-- Contact liujiawei18@mails.ucas.ac.cn for commercial use.
+For a separate license covering eligible components, see [commercial licensing](https://github.com/nachifur/MulimgViewer/blob/master/COMMERCIAL.md) or email the MulimgViewer Project Initiator (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).
