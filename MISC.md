@@ -1,4 +1,12 @@
-# Acknowledgements <a name="8.0"></a> 
+The manual and project information are now maintained on Read the Docs.
+
+使用手册和项目资料现已迁至 Read the Docs。
+
+- [English user manual](https://mulimgviewer.readthedocs.io/zh-cn/latest/i18n/en/)
+- [简体中文手册](https://mulimgviewer.readthedocs.io/zh-cn/latest/)
+- [致谢](https://mulimgviewer.readthedocs.io/zh-cn/latest/misc/acknowledgements.html)
+
+# Acknowledgements <a name="8.0"></a>
 * Everyone in the QQ group;
 * nothingeasy: improvement opinions-(input method, new addition: import and storage of path files);
 * JuZiSYJ: Suggestions for improvement-(Save original image with frame + parallel zoom);
@@ -15,15 +23,5 @@
   * Supports `pip install MulimgViewer`
 
 # Future enhancements
-Please share suggestions and feedback in [GitHub Issues](https://github.com/nachifur/MulimgViewer/issues). To contribute, read the [contributor guide](https://github.com/nachifur/MulimgViewer/blob/master/CONTRIBUTING.md) or contact the MulimgViewer Project Founder (nachifur) at [nachifur@qq.com](mailto:nachifur@qq.com).
-- [x] Add precise positioning (currently there is a slider)
-- [x] Add image index view to facilitate precise positioning
-- [x] Parallel partial zoom function (used for contrast experiment pictures in the paper **needed urgently!**)
-- [x] Input method, new: import and storage of path files (@nothingeasy provides suggestions for improvement)
-- [x] Add delete function (perfect filter function)
-- [x] Save the original framed image (@JuZiSYJ provides suggestions for improvement)
-- [x] Each image can be rotated after clicking
-- [x] Add multi-box zoom function (@JuZiSYJ provides suggestions for improvement)
-- [x] Remove the box of cropped images (@stefanklut provides suggestions for improvement)
-- [x] Comparison of high-definition images, and 1:1 output of enlarged images (@Faberman provides suggestions for improvement)
-- [x] Add title for each image (@Faberman provides suggestions for improvement)
+
+See [GitHub Issues](https://github.com/nachifur/MulimgViewer/issues) for feature requests and suggestions.
